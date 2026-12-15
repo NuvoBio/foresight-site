@@ -1,0 +1,2713 @@
+{
+  "peptide": "Cotadutide",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "kg_multihop_3",
+  "created": "2026-11-26T19:53:48+00:00",
+  "kg": {
+    "built_at": "2026-11-26T14:31:07+00:00",
+    "nodes": 2548,
+    "edges": 3480
+  },
+  "settings": {
+    "max_proteins": 50,
+    "max_hops": 2,
+    "max_paths": 150,
+    "per_protein": 12,
+    "outcome_share": 0.6,
+    "max_tool_calls": 20,
+    "intended_targets": [],
+    "intended_action": null
+  },
+  "usage": {
+    "input_tokens": 37970,
+    "output_tokens": 2011,
+    "requests": 1
+  },
+  "error": "",
+  "record_error": "",
+  "predictions": [
+    {
+      "ae": "Nausea",
+      "frequency_pct": 25.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Decreased appetite",
+      "frequency_pct": 15.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Vomiting",
+      "frequency_pct": 12.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Hyperglycaemia",
+      "frequency_pct": 8.0,
+      "severity": "mild/moderate"
+    }
+  ],
+  "overall_severity": "98% mild/moderate, 2% severe, 0% fatal",
+  "records": [
+    {
+      "ae": "Nausea",
+      "frequency_pct": 25.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GCGR",
+        "GIPR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "convergent_multi_protein_effect",
+        "physiological_process_effect"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e2437"
+        ]
+      ],
+      "inferred_hops": [
+        "GCGR/GIPR agonism -> area postrema and gastric emptying -> nausea"
+      ],
+      "mechanism": "Incretin-type receptor agonism acts on brainstem emetic centres and slows gastric emptying, producing nausea.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 50
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 10,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "drug:glucagon",
+            "type": "drug",
+            "name": "glucagon",
+            "degree": 3,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e2437",
+            "source": "drug:glucagon",
+            "source_name": "glucagon",
+            "predicate": "binds",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "literature",
+            "species": "unknown",
+            "document": "GLP-1R signaling neighborhoods associate with the susceptibility to adverse drug reactions of incretin mimetics.",
+            "doc_id": "medcpt:37813859:ea394630ea",
+            "pmid": "37813859",
+            "evidence": "used to treat severe hypoglycemia by targeting the glucagon receptor"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Vomiting",
+      "frequency_pct": 12.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GCGR",
+        "GIPR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "convergent_multi_protein_effect",
+        "physiological_process_effect"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e2437"
+        ]
+      ],
+      "inferred_hops": [
+        "GCGR/GIPR agonism -> emetic signalling -> vomiting"
+      ],
+      "mechanism": "The same central and gastric effects as nausea, at higher intensity.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 50
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 10,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "drug:glucagon",
+            "type": "drug",
+            "name": "glucagon",
+            "degree": 3,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e2437",
+            "source": "drug:glucagon",
+            "source_name": "glucagon",
+            "predicate": "binds",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "literature",
+            "species": "unknown",
+            "document": "GLP-1R signaling neighborhoods associate with the susceptibility to adverse drug reactions of incretin mimetics.",
+            "doc_id": "medcpt:37813859:ea394630ea",
+            "pmid": "37813859",
+            "evidence": "used to treat severe hypoglycemia by targeting the glucagon receptor"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Decreased appetite",
+      "frequency_pct": 15.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GIPR",
+        "GCGR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "physiological_process_effect"
+      ],
+      "kg_paths": [
+        [
+          "e12"
+        ]
+      ],
+      "inferred_hops": [
+        "receptor agonism -> hypothalamic satiety signalling -> decreased appetite"
+      ],
+      "mechanism": "Incretin and glucagon receptor signalling increases satiety.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 50
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 8,
+            "gene": "GIPR",
+            "accession": "P48546"
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Hyperglycaemia",
+      "frequency_pct": 8.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "GCGR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "direct_target_effect"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e2437",
+          "e2436"
+        ]
+      ],
+      "inferred_hops": [
+        "GCGR agonism -> hepatic glucose output -> hyperglycaemia"
+      ],
+      "mechanism": "Hepatic GCGR activation drives glycogenolysis and gluconeogenesis, raising blood glucose.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 50
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 10,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "drug:glucagon",
+            "type": "drug",
+            "name": "glucagon",
+            "degree": 3,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          },
+          {
+            "node_id": "disease:severehypoglycemia",
+            "type": "disease",
+            "name": "severe hypoglycemia",
+            "degree": 1,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e2437",
+            "source": "drug:glucagon",
+            "source_name": "glucagon",
+            "predicate": "binds",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "literature",
+            "species": "unknown",
+            "document": "GLP-1R signaling neighborhoods associate with the susceptibility to adverse drug reactions of incretin mimetics.",
+            "doc_id": "medcpt:37813859:ea394630ea",
+            "pmid": "37813859",
+            "evidence": "used to treat severe hypoglycemia by targeting the glucagon receptor"
+          },
+          {
+            "edge_id": "e2436",
+            "source": "drug:glucagon",
+            "source_name": "glucagon",
+            "predicate": "treats",
+            "target": "disease:severehypoglycemia",
+            "target_name": "severe hypoglycemia",
+            "origin": "literature",
+            "species": "unknown",
+            "document": "GLP-1R signaling neighborhoods associate with the susceptibility to adverse drug reactions of incretin mimetics.",
+            "doc_id": "medcpt:37813859:ea394630ea",
+            "pmid": "37813859",
+            "evidence": "glucagon, which is used to treat severe hypoglycemia by targeting the glucagon receptor"
+          }
+        ]
+      }
+    }
+  ],
+  "tool_calls": [],
+  "paths_given": [
+    {
+      "id": "P1",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e59"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "kegg:H03085"
+      ],
+      "score": 2.0
+    },
+    {
+      "id": "P2",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1734"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50246118"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P3",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1735"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50246103"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P4",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1736"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50454783"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P5",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1737"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50246080"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P6",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1738"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50454784"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P7",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1739"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50462081"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P8",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1740"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50246102"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P9",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1741"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50462079"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P10",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1742"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50246078"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P11",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1743"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50246116"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P12",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1744"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50454782"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P13",
+      "protein": "uniprot:P63104",
+      "rank": 1.0,
+      "edges": [
+        "e1",
+        "e1745"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P63104",
+        "bindingdb:50462845"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P14",
+      "protein": "uniprot:P62258",
+      "rank": 7.0,
+      "edges": [
+        "e7",
+        "e210"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P62258",
+        "disease:endometrialstromalsarcoma"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "P15",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e278"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "disease:medullarythyroidcancer"
+      ],
+      "score": 0.8107
+    },
+    {
+      "id": "P16",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e149"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "kegg:H00606"
+      ],
+      "score": 0.7737
+    },
+    {
+      "id": "P17",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1991"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:rash"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P18",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1992"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:rash"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P19",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1993"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:pruritu"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P20",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1994"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:transaminaseincreased"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P21",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1995"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:cognitivedisturbance"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P22",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1996"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:anxiety"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P23",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1997"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:depression"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P24",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1998"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:suicidalideation"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P25",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e1999"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:elevatedlipase"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P26",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e2000"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:elevatedamylase"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P27",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e2001"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:confusion"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P28",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009",
+        "e2004"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib",
+        "adverse_event:mucositi"
+      ],
+      "score": 0.6485
+    },
+    {
+      "id": "P29",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e2437",
+        "e2436"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "drug:glucagon",
+        "disease:severehypoglycemia"
+      ],
+      "score": 0.6333
+    },
+    {
+      "id": "P30",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e214"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "kegg:H02787"
+      ],
+      "score": 0.6309
+    },
+    {
+      "id": "P31",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e1796",
+        "e1792"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "adverse_event:hypocalcemia",
+        "adverse_event:tetany"
+      ],
+      "score": 0.561
+    },
+    {
+      "id": "P32",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e1796",
+        "e1794"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "adverse_event:hypocalcemia",
+        "adverse_event:torsadedepointe"
+      ],
+      "score": 0.561
+    },
+    {
+      "id": "P33",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e1796",
+        "e1795"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "adverse_event:hypocalcemia",
+        "adverse_event:arrest"
+      ],
+      "score": 0.561
+    },
+    {
+      "id": "P34",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e270"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:H00103"
+      ],
+      "score": 0.5579
+    },
+    {
+      "id": "P35",
+      "protein": "uniprot:P62258",
+      "rank": 7.0,
+      "edges": [
+        "e7",
+        "e210",
+        "e2776"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P62258",
+        "disease:endometrialstromalsarcoma",
+        "drug:pazopanib"
+      ],
+      "score": 0.5303
+    },
+    {
+      "id": "P36",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e1796"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "adverse_event:hypocalcemia"
+      ],
+      "score": 0.5289
+    },
+    {
+      "id": "P37",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e102"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-450385"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P38",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e104"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-170968"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P39",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e105"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-9726842"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P40",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e106"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-5674135"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P41",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e107"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-165159"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P42",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e108"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-5675221"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P43",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e109"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-6802955"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P44",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e110"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-5673000"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P45",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e116"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-9726840"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P46",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e117"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-6802952"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P47",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e119"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-9656223"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P48",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e120"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "reactome:R-HSA-6802948"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P49",
+      "protein": "uniprot:Q15436",
+      "rank": 15.0,
+      "edges": [
+        "e15",
+        "e295"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q15436",
+        "kegg:H01105"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "P50",
+      "protein": "uniprot:Q15437",
+      "rank": 16.0,
+      "edges": [
+        "e16",
+        "e303"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q15437",
+        "kegg:H00917"
+      ],
+      "score": 0.4893
+    },
+    {
+      "id": "P51",
+      "protein": "uniprot:Q15437",
+      "rank": 16.0,
+      "edges": [
+        "e16",
+        "e304"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q15437",
+        "kegg:H01222"
+      ],
+      "score": 0.4893
+    },
+    {
+      "id": "P52",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e357"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "kegg:H00254"
+      ],
+      "score": 0.4421
+    },
+    {
+      "id": "P53",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e358"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "kegg:H02035"
+      ],
+      "score": 0.4421
+    },
+    {
+      "id": "P54",
+      "protein": "uniprot:Q96B97",
+      "rank": 23.0,
+      "edges": [
+        "e23",
+        "e362"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q96B97",
+        "kegg:H00085"
+      ],
+      "score": 0.4362
+    },
+    {
+      "id": "P55",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e278",
+        "e3085"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "disease:medullarythyroidcancer",
+        "drug:tirzepatide"
+      ],
+      "score": 0.4299
+    },
+    {
+      "id": "P56",
+      "protein": "uniprot:Q9H257",
+      "rank": 34.0,
+      "edges": [
+        "e34",
+        "e601"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q9H257",
+        "kegg:H01109"
+      ],
+      "score": 0.3899
+    },
+    {
+      "id": "P57",
+      "protein": "uniprot:Q9H257",
+      "rank": 34.0,
+      "edges": [
+        "e34",
+        "e602"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q9H257",
+        "kegg:H02525"
+      ],
+      "score": 0.3899
+    },
+    {
+      "id": "P58",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e163"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-9929491"
+      ],
+      "score": 0.3869
+    },
+    {
+      "id": "P59",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e1730"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "bindingdb:32017"
+      ],
+      "score": 0.3869
+    },
+    {
+      "id": "P60",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e1731"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "bindingdb:32022"
+      ],
+      "score": 0.3869
+    },
+    {
+      "id": "P61",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e1732"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "bindingdb:32068"
+      ],
+      "score": 0.3869
+    },
+    {
+      "id": "P62",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e1733"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "bindingdb:32074"
+      ],
+      "score": 0.3869
+    },
+    {
+      "id": "P63",
+      "protein": "uniprot:P84243",
+      "rank": 37.0,
+      "edges": [
+        "e37",
+        "e718"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P84243",
+        "kegg:H02617"
+      ],
+      "score": 0.3811
+    },
+    {
+      "id": "P64",
+      "protein": "uniprot:P20851",
+      "rank": 39.0,
+      "edges": [
+        "e39",
+        "e781"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P20851",
+        "kegg:H00106"
+      ],
+      "score": 0.3758
+    },
+    {
+      "id": "P65",
+      "protein": "uniprot:Q99496",
+      "rank": 46.0,
+      "edges": [
+        "e46",
+        "e826"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q99496",
+        "kegg:H02587"
+      ],
+      "score": 0.3601
+    },
+    {
+      "id": "P66",
+      "protein": "uniprot:P31947",
+      "rank": 6.0,
+      "edges": [
+        "e6",
+        "e167"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31947",
+        "kegg:hsa04960"
+      ],
+      "score": 0.3562
+    },
+    {
+      "id": "P67",
+      "protein": "uniprot:P31947",
+      "rank": 6.0,
+      "edges": [
+        "e6",
+        "e169"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31947",
+        "kegg:hsa04115"
+      ],
+      "score": 0.3562
+    },
+    {
+      "id": "P68",
+      "protein": "uniprot:P31947",
+      "rank": 6.0,
+      "edges": [
+        "e6",
+        "e173"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31947",
+        "reactome:R-HSA-9968551"
+      ],
+      "score": 0.3562
+    },
+    {
+      "id": "P69",
+      "protein": "uniprot:P31947",
+      "rank": 6.0,
+      "edges": [
+        "e6",
+        "e178"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31947",
+        "reactome:R-HSA-6804114"
+      ],
+      "score": 0.3562
+    },
+    {
+      "id": "P70",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e1796",
+        "e1793"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "adverse_event:hypocalcemia",
+        "adverse_event:arrhythmia"
+      ],
+      "score": 0.3539
+    },
+    {
+      "id": "P71",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e847"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "kegg:H00508"
+      ],
+      "score": 0.3526
+    },
+    {
+      "id": "P72",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e848"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "kegg:H00495"
+      ],
+      "score": 0.3526
+    },
+    {
+      "id": "P73",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e849"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "kegg:H00479"
+      ],
+      "score": 0.3526
+    },
+    {
+      "id": "P74",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e850"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "kegg:H00680"
+      ],
+      "score": 0.3526
+    },
+    {
+      "id": "P75",
+      "protein": "uniprot:P62258",
+      "rank": 7.0,
+      "edges": [
+        "e7",
+        "e193"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P62258",
+        "reactome:R-HSA-8862803"
+      ],
+      "score": 0.3333
+    },
+    {
+      "id": "P76",
+      "protein": "uniprot:P62258",
+      "rank": 7.0,
+      "edges": [
+        "e7",
+        "e194"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P62258",
+        "reactome:R-HSA-3371511"
+      ],
+      "score": 0.3333
+    },
+    {
+      "id": "P77",
+      "protein": "uniprot:P62258",
+      "rank": 7.0,
+      "edges": [
+        "e7",
+        "e197"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P62258",
+        "reactome:R-HSA-205025"
+      ],
+      "score": 0.3333
+    },
+    {
+      "id": "P78",
+      "protein": "uniprot:P62258",
+      "rank": 7.0,
+      "edges": [
+        "e7",
+        "e198"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P62258",
+        "reactome:R-HSA-8876198"
+      ],
+      "score": 0.3333
+    },
+    {
+      "id": "P79",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e1723"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "chembl:CHEMBL3814675"
+      ],
+      "score": 0.3155
+    },
+    {
+      "id": "P80",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e211"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "kegg:hsa04922"
+      ],
+      "score": 0.3155
+    },
+    {
+      "id": "P81",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e217"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "reactome:R-HSA-163359"
+      ],
+      "score": 0.3155
+    },
+    {
+      "id": "P82",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e1910"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:antibodyprotacconjugate"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P83",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e1917"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:arv771"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P84",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e1926"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:azd5153"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P85",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2009"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:buparlisib"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P86",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2521"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:jq1"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P87",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2522"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:jq1"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P88",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2523"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:jq1"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P89",
+      "protein": "uniprot:O60885",
+      "rank": 29.0,
+      "edges": [
+        "e29",
+        "e2777"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O60885",
+        "drug:pcprotac1"
+      ],
+      "score": 0.3057
+    },
+    {
+      "id": "P90",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e220"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "kegg:hsa03013"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P91",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e223"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-9639288"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P92",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e224"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-141444"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P93",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e227"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-5619107"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P94",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e228"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-9648025"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P95",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e231"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-1855196"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P96",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e232"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-1855229"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P97",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e233"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-1855170"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P98",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e234"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-1169408"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P99",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e236"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-68877"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P100",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e237"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-168333"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P101",
+      "protein": "uniprot:P55735",
+      "rank": 9.0,
+      "edges": [
+        "e9",
+        "e238"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P55735",
+        "reactome:R-HSA-168276"
+      ],
+      "score": 0.301
+    },
+    {
+      "id": "P102",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e2437"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "drug:glucagon"
+      ],
+      "score": 0.2985
+    },
+    {
+      "id": "P103",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e265",
+        "e1113"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:hsa04610",
+        "adverse_event:hypoacusi"
+      ],
+      "score": 0.2959
+    },
+    {
+      "id": "P104",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e265",
+        "e1790"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:hsa04610",
+        "adverse_event:embolicstroke"
+      ],
+      "score": 0.2959
+    },
+    {
+      "id": "P105",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e266"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:hsa05171"
+      ],
+      "score": 0.2789
+    },
+    {
+      "id": "P106",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e272"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "reactome:R-HSA-166665"
+      ],
+      "score": 0.2789
+    },
+    {
+      "id": "P107",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e78"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "kegg:hsa05161"
+      ],
+      "score": 0.2717
+    },
+    {
+      "id": "P108",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2926"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "disease:spinalmuscularatrophy"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P109",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2927"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "disease:spinalmuscularatrophy"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P110",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2928"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "disease:spinalmuscularatrophy"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P111",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2930"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:tachycardia"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P112",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2931"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:tachycardia"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P113",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2932"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:urinaryretention"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P114",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2933"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:urinaryretention"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P115",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2934"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:flatulence"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P116",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2935"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:flatulence"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P117",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2936"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:photosensitivity"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P118",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2937"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:photosensitivity"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P119",
+      "protein": "uniprot:P47755",
+      "rank": 14.0,
+      "edges": [
+        "e14",
+        "e2929",
+        "e2938"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47755",
+        "drug:risdiplam",
+        "adverse_event:elevatedhepaticenzymeactivitie"
+      ],
+      "score": 0.257
+    },
+    {
+      "id": "P120",
+      "protein": "uniprot:Q15436",
+      "rank": 15.0,
+      "edges": [
+        "e15",
+        "e298"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q15436",
+        "reactome:R-HSA-5694530"
+      ],
+      "score": 0.25
+    },
+    {
+      "id": "P121",
+      "protein": "uniprot:Q15436",
+      "rank": 15.0,
+      "edges": [
+        "e15",
+        "e300"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q15436",
+        "reactome:R-HSA-1655829"
+      ],
+      "score": 0.25
+    },
+    {
+      "id": "P122",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e1718"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "bindingdb:50652792"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P123",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e87"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "reactome:R-HSA-9614399"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P124",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e150"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-8854518"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P125",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e152"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-5620912"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P126",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e154"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-380259"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P127",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e155"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-380284"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P128",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e157"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-380320"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P129",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e158"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-380270"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P130",
+      "protein": "uniprot:P61981",
+      "rank": 5.0,
+      "edges": [
+        "e5",
+        "e159"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P61981",
+        "reactome:R-HSA-2565942"
+      ],
+      "score": 0.2441
+    },
+    {
+      "id": "P131",
+      "protein": "uniprot:P47756",
+      "rank": 17.0,
+      "edges": [
+        "e17",
+        "e314"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47756",
+        "reactome:R-HSA-9013405"
+      ],
+      "score": 0.2398
+    },
+    {
+      "id": "P132",
+      "protein": "uniprot:P47756",
+      "rank": 17.0,
+      "edges": [
+        "e17",
+        "e315"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47756",
+        "reactome:R-HSA-9035034"
+      ],
+      "score": 0.2398
+    },
+    {
+      "id": "P133",
+      "protein": "uniprot:P47872",
+      "rank": 19.0,
+      "edges": [
+        "e19",
+        "e329"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47872",
+        "kegg:hsa04976"
+      ],
+      "score": 0.2314
+    },
+    {
+      "id": "P134",
+      "protein": "uniprot:O43639",
+      "rank": 20.0,
+      "edges": [
+        "e20",
+        "e337"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O43639",
+        "kegg:hsa04518"
+      ],
+      "score": 0.2277
+    },
+    {
+      "id": "P135",
+      "protein": "uniprot:O43639",
+      "rank": 20.0,
+      "edges": [
+        "e20",
+        "e342"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O43639",
+        "reactome:R-HSA-3928664"
+      ],
+      "score": 0.2277
+    },
+    {
+      "id": "P136",
+      "protein": "uniprot:O43639",
+      "rank": 20.0,
+      "edges": [
+        "e20",
+        "e346"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O43639",
+        "reactome:R-HSA-8985801"
+      ],
+      "score": 0.2277
+    },
+    {
+      "id": "P137",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e76"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "kegg:hsa04519"
+      ],
+      "score": 0.2247
+    },
+    {
+      "id": "P138",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e80"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "kegg:hsa04390"
+      ],
+      "score": 0.2247
+    },
+    {
+      "id": "P139",
+      "protein": "uniprot:P27348",
+      "rank": 2.0,
+      "edges": [
+        "e2",
+        "e81"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P27348",
+        "kegg:hsa04114"
+      ],
+      "score": 0.2247
+    },
+    {
+      "id": "P140",
+      "protein": "uniprot:Q96B97",
+      "rank": 23.0,
+      "edges": [
+        "e23",
+        "e370"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q96B97",
+        "reactome:R-HSA-8866376"
+      ],
+      "score": 0.2181
+    },
+    {
+      "id": "P141",
+      "protein": "uniprot:Q04917",
+      "rank": 4.0,
+      "edges": [
+        "e4",
+        "e1725"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q04917",
+        "chembl:CHEMBL3814675"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P142",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e371"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "kegg:hsa05100"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P143",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e376"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "kegg:hsa04666"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P144",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e380"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "kegg:hsa05170"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P145",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e386"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "kegg:hsa04015"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P146",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e390"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "kegg:hsa05135"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P147",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e396"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "reactome:R-HSA-8849471"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P148",
+      "protein": "uniprot:P46108",
+      "rank": 24.0,
+      "edges": [
+        "e24",
+        "e400"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P46108",
+        "reactome:R-HSA-372708"
+      ],
+      "score": 0.2153
+    },
+    {
+      "id": "P149",
+      "protein": "uniprot:P20851",
+      "rank": 39.0,
+      "edges": [
+        "e39",
+        "e779",
+        "e1113"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P20851",
+        "kegg:hsa04610",
+        "adverse_event:hypoacusi"
+      ],
+      "score": 0.1993
+    },
+    {
+      "id": "P150",
+      "protein": "uniprot:P20851",
+      "rank": 39.0,
+      "edges": [
+        "e39",
+        "e779",
+        "e1790"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P20851",
+        "kegg:hsa04610",
+        "adverse_event:embolicstroke"
+      ],
+      "score": 0.1993
+    }
+  ],
+  "explored": {
+    "nodes_shown": 167,
+    "edges_shown": 177,
+    "nodes_from_tools": [],
+    "edges_from_tools": [],
+    "edges_cited": [
+      "e12",
+      "e2436",
+      "e2437",
+      "e8"
+    ],
+    "nodes_cited": [
+      "disease:severehypoglycemia",
+      "drug:glucagon",
+      "peptide:Cotadutide",
+      "uniprot:P47871",
+      "uniprot:P48546"
+    ],
+    "edges_cited_from_tools": []
+  }
+}

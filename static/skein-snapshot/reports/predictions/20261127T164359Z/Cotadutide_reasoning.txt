@@ -1,0 +1,32 @@
+I made seven graph queries: GCGR, GIPR, CALCR, CRHR1, VIPR2 and SCTR. The GCGR and CALCR walks added useful drug-level adverse events. The GIPR, CRHR1, VIPR2 and SCTR walks returned no adverse-event paths.
+
+Triage
+- Class B GPCRs are cell-surface proteins with abundant peptide agonist precedent. GCGR, GIPR, GLP2R, GHRHR, CALCR and PTH1R are rated likely perturbed. This assumes a peptide-like agonist that cannot enter cells.
+- VIPR1, VIPR2, SCTR, ADCYAP1R1, CRHR1/2 and PTH2R are rated uncertain, because only the prediction and binding data support them. No adverse-event chains were found for CRHR1, VIPR2 or SCTR.
+- YWHAB, SFN, CRK, SEC16A, GRAP, CPEB1, PIP4K2A and EPB41L2 are intracellular and rated unlikely perturbed. They produce no events.
+- PSGs, CEACAMs, complement proteins, XCLs, IFNE, RYK and the other secreted or membrane proteins have no pharmacological precedent. They produce no events except a weak FPR1 association, rated uncertain.
+
+Retained events
+- Diarrhoea: pramlintide and salmon calcitonin at CALCR, teduglutide at GLP2R, sermorelin at GHRHR and tirzepatide at GIPR all report it. Cyclic AMP (cAMP) signalling changes intestinal secretion and motility. Several proteins converge. Direction is assumed to be agonism.
+- Decreased appetite: pramlintide at CALCR, tirzepatide at GIPR, teduglutide at GLP2R and sermorelin at GHRHR report it. The mechanism is amylin- and incretin-type satiety signalling.
+- Abdominal pain: calcitonin salmon, teduglutide, sermorelin and tirzepatide report it.
+- Abdominal distension: teduglutide and sermorelin report it.
+- Headache: glucagon, pramlintide, calcitonin salmon, tirzepatide and teriparatide report it. Mechanism is cAMP-mediated vasodilation.
+- Dizziness: pramlintide, calcitonin salmon, tirzepatide and teriparatide report it.
+- Blood glucose increased: glucagon and pramlintide report it. GCGR drives hepatic glycogenolysis.
+- Hypoglycaemia: glucagon and pramlintide report it, through altered insulin–glucagon balance. Confidence is low.
+- Arthralgia: calcitonin, calcitonin salmon, pramlintide, teriparatide and sermorelin report it. The mechanism is unexplained, so confidence is low.
+- Back pain: calcitonin, calcitonin salmon, pramlintide and teriparatide report it. The mechanism is unexplained, so confidence is low.
+- Dyspnoea: glucagon, pramlintide, calcitonin salmon and teriparatide report it. The mechanism is unexplained, so confidence is low.
+- Hypotension: glucagon reports it. VIPR1/2 vasodilation is a possible mechanism, and VIPR1/2 are only uncertain. Confidence is low.
+- Weight decreased: pramlintide and calcitonin salmon report it, as an extension of appetite suppression.
+- Anaphylactic reaction: sermorelin reports it, from peptide hypersensitivity.
+- Medullary thyroid cancer: tirzepatide has a boxed warning, and calcitonin has a ChEMBL carcinogenicity withdrawal. The mechanism is C-cell stimulation. Confidence is low.
+- Drug-induced agranulocytosis: only an annotation association with FPR1. Confidence is low.
+
+Cross-protein points
+- The gut and appetite events converge across CALCR, GIPR, GLP2R and GHRHR.
+- The vasodilatory events (headache, dizziness) converge across GCGR, CALCR, GIPR and PTH1R.
+- GCGR agonism raises glucose, while the incretin and amylin receptors lower it. These effects may partly offset each other.
+
+Severity is mostly mild/moderate.

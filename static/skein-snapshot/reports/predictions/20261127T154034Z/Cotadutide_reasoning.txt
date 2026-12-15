@@ -1,0 +1,52 @@
+Assumption: the intervention is a peptide-like GCGR agonist and cannot cross the plasma membrane.
+
+Step 1 triage:
+- GCGR is the intended target and is likely perturbed. It is a cell-surface receptor, and glucagon and dasiglucagon are agonists (e13584, e13581). Agonism raises hepatic cAMP, glycogenolysis and gluconeogenesis, and raises heart rate.
+- GIPR, GLP2R, SCTR, VIPR1, VIPR2, GHRHR, ADCYAP1R1, PTH1R, PTH2R, CRHR1, CRHR2 and CALCR are class B GPCR relatives with surface access. A peptide agonist could cross-activate some of them. Each is uncertain, because family membership alone is not evidence of activation.
+  - GLP2R and GIPR have approved agonists, and GIPR is a plausible co-target.
+  - Their effects would be GI (GLP2R: abdominal pain, distension, diarrhoea, from teduglutide faers edges e11046 and e11051) and GIPR-related nausea.
+- The 14-3-3 proteins (YWHA*, SFN), actins, histones, CAPZ and SEC proteins, nuclear proteins (BRD2, BRD3, BRD4, TP53, AR, PGR, HDAC3, EP300, CDK4 and similar) are intracellular. They are also housekeeping or non-specific hits. They are unlikely perturbed, and no AE is predicted from them.
+- The secreted or surface proteins PSG, CEACAM, C8G, CLU, FPR1, FPR2 and FPR3 are also unlikely perturbed. No ligand precedent is offered, so I make no prediction from them.
+
+Step 2/4 records:
+
+1. Blood glucose increased / hyperglycaemia
+- Protein: GCGR (likely perturbed).
+- Relationship: direct_target_effect and pharmacological_support.
+- Mechanism: GCGR agonism in hepatocytes raises cAMP, which drives glycogenolysis and gluconeogenesis, so glucose rises within hours.
+- Evidence: glucagon is an agonist (e13584), and FAERS lists blood glucose increased (e13589).
+- Frequency: estimated about 20%, with no quantitative reference.
+- Severity: mild/moderate.
+- Confidence: medium.
+
+2. Nausea
+- Proteins: GCGR (likely); GIPR and GLP2R are uncertain contributors.
+- Relationship: pharmacological_support.
+- Mechanism: GCGR agonism and related class B receptor activation slow gastric motility and act on the area postrema, which produces nausea.
+- Evidence: glucagon has known nausea and vomiting reports. The retrieved edges list headache (e13595) rather than nausea, so this is an inference from physiology.
+- Frequency: estimated about 15%.
+- Severity: mild/moderate.
+- Confidence: low to medium.
+- Hypoglycaemia (e13596) is an unexplained FAERS event, probably from rebound insulin, and I do not predict it.
+
+3. Headache
+- Protein: GCGR (likely).
+- Relationship: pharmacological_support.
+- Evidence: FAERS reports headache for glucagon (e13595).
+- Mechanism: this is weakly explained, probably through vasoactive effects.
+- Frequency: estimated about 8%.
+- Severity: mild/moderate.
+- Confidence: low to medium.
+
+4. Hypotension
+- Protein: GCGR (likely).
+- Relationship: pharmacological_support.
+- Evidence: FAERS reports hypotension for glucagon (e13597).
+- Mechanism: this is unexplained, since glucagon usually raises heart rate, and so confidence is low.
+- Frequency: estimated about 4%.
+- Severity: mild/moderate.
+- Confidence: low.
+
+Step 3: There is no strong convergence across proteins. GCGR, GIPR and GLP2R may jointly contribute to nausea, but GIPR and GLP2R are uncertain.
+
+Step 6: Severity distribution is mostly mild/moderate.

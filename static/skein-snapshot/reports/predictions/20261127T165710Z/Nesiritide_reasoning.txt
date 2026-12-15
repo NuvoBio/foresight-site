@@ -1,0 +1,30 @@
+I made 7 graph queries. They found no adverse-event outcomes attached to any drug at the natriuretic peptide receptors. Carperitide (e12870, e12871, e12872) and PL-3994 (e12873) have no outcome edges, and vosoritide (e13055) has none either. The natriuretic peptide receptor predictions therefore rest on physiology, not on reported outcomes, and their confidence is capped at low.
+
+**Step 1: Triage**
+- **NPR1, NPR2, NPR3:** likely perturbed. They are cell-surface receptors with many peptide ligands in BindingDB at nanomolar EC50. Carperitide is an agonist at all three (e12870, e12871, e12872). I assume agonism, because the intervention is listed as an NPR1 agonist (e12869). That direction is an assumption.
+- **GUCY2C:** likely perturbed, assuming agonism. It is a cell-surface receptor with agonist precedent (linaclotide, e23467; plecanatide, e13058). Plecanatide has FAERS reports of diarrhoea, abdominal pain, distension and flatulence.
+- **GUCY2D, GUCY2F, GUCY1B2:** uncertain or unlikely. They are retinal or soluble cyclases with no outcome evidence. No event is predicted from them.
+- **SERPINE1, SERPINC1 and the other serpins:** uncertain. The only edges are insulin or exenatide effects on PAI-1 and PNU-145156E lowering antithrombin. Those effects come from other agents, so no event is predicted.
+- **Carboxypeptidases, cathepsins, ALOX enzymes, LCN2:** uncertain or unlikely, with only binding data or in-silico support. No event is predicted.
+- **Adenylate cyclases, 14-3-3 proteins, JUP and the other intracellular proteins:** unlikely, as a large peptide cannot cross the plasma membrane. They are probably prediction artefacts. No event is predicted.
+
+**Step 2: Relationships**
+- **Diarrhoea, abdominal pain, abdominal distension, flatulence (GUCY2C):**
+  - Chain: agonism raises cGMP, which increases intestinal chloride and fluid secretion and transit, producing these events.
+  - Support: plecanatide FAERS edges (e13066, e13062, e13060, e13072) and GUCY2C regulating cGMP (e7030).
+  - Confidence is medium. A peptide may be less locally restricted than linaclotide or plecanatide.
+- **Hypotension (NPR1 and NPR2, with NPR3 if clearance is blocked):**
+  - Chain: agonism raises cGMP, causing vasodilation and natriuresis, which lowers blood pressure.
+  - Support: established physiology only. The chain is inferred.
+  - Confidence is low, because there is no graph-reported outcome for any natriuretic peptide drug.
+- **Dizziness:** a consequence of hypotension, and also reported for plecanatide (e13067). Confidence is low.
+- **Headache:** cGMP-mediated cranial vasodilation, also reported for plecanatide (e13073). Confidence is low.
+
+**Step 3: Convergence**
+NPR1 and NPR2 converge on cGMP-mediated vasodilation. GUCY2C acts separately in the gut, but also raises cGMP. The same pathway could amplify systemic cGMP effects if the agent is absorbed.
+
+**Step 4: Frequency**
+All frequencies are reasoned estimates. Plecanatide diarrhoea in trials is about 5%, which I raised for a novel agent.
+
+**Step 6: Severity**
+Most cases would be mild to moderate. Severe hypotension is a minority.

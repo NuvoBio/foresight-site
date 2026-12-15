@@ -25,3 +25,10 @@ foresight_site.tgz
 
 # skein outputs, linked by scripts/link-skein.mjs
 /static/skein
+
+# skein snapshot for the Pages build: commit only what the site loads
+/static/skein-snapshot/**
+!/static/skein-snapshot/**/
+!/static/skein-snapshot/kg/kg.sqlite
+!/static/skein-snapshot/reports/predictions/*/*.json
+!/static/skein-snapshot/reports/predictions/*/*_reasoning.txt

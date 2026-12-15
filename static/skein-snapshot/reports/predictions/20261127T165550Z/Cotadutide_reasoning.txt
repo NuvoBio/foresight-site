@@ -1,0 +1,29 @@
+Assumptions: the intervention is a peptide that cannot enter cells, and the direction of perturbation is agonism at the class B GPCRs. The intracellular and housekeeping proteins (YWHAB, SFN, CRK, UBE2D3, SEC16A, PIP4K2A, RPSA, RPSA2, CPEB1, GRAP, EPB41L2/3) are unlikely perturbed. CEACAMs, PSGs, complement proteins, TIMPs, chemokines, FPRs, NXPH, DKKL1, IFNE, LTBR, RYK, SPINT2, CLU, C4BPB and the TMEM255 proteins are also unlikely perturbed. They have no ligand precedent and look like prediction artefacts. I predict no events from any of these.
+
+Triage of the receptors:
+- GCGR, GIPR and GLP2R are likely perturbed. They are cell-surface receptors with approved peptide agonists (glucagon, tirzepatide, teduglutide).
+- PTH1R is uncertain. It has precedent from the peptide agonists teriparatide and parathyroid hormone.
+- The other class B receptors (VIPR1/2, ADCYAP1R1, SCTR, CALCR, GHRHR, CRHR1/2, PTH2R) are uncertain. They are cell-surface, with ligand precedent but no independent support. The graph gave no adverse-event paths for VIPR2.
+
+Tool results:
+- GCGR agonist glucagon: FAERS reports of Blood glucose increased, Hypoglycaemia, Headache, Hypotension and Dyspnoea.
+- GLP2R agonist teduglutide: FAERS reports of Abdominal pain, Abdominal distension, Diarrhoea, Nausea, Vomiting, Decreased appetite, Intestinal obstruction, Dehydration, Flatulence and Fatigue.
+- GIPR agonist tirzepatide: FAERS reports of Nausea, Vomiting, Diarrhoea, Constipation, Decreased appetite, Eructation, Injection site reactions, Alopecia and Dizziness. It carries a carcinogenicity black box warning (e13534).
+- PTH1R agonists: teriparatide has FAERS reports of Arthralgia, Back pain, Bone pain, Muscle spasms and Dizziness. Parathyroid hormone has FAERS reports of Blood calcium increased and decreased, and a carcinogenicity black box warning.
+
+Convergence:
+- GIPR and GLP2R converge on nausea, vomiting, diarrhoea and decreased appetite through gut motility and central satiety signalling.
+- GIPR and PTH1R both carry a carcinogenicity warning.
+- Cardiovascular events from GCGR and the VIP receptors are weak inferences.
+
+Frequencies are reasoned estimates, not quantitative references. Confidence is capped at medium by that, and by the assumed direction of perturbation.
+
+Records (each rests on a cited agonist-FAERS chain plus an inferred physiological step):
+- Nausea, Vomiting, Diarrhoea, Decreased appetite: GIPR and GLP2R, medium. Paths e12>e13533>e13555 and e13>e11043>e11059.
+- Abdominal pain, Abdominal distension: GLP2R, medium. The GLP-2R agonist drives mucosal growth and altered motility.
+- Intestinal obstruction: GLP2R, medium, with animal growth evidence (e735) as support only.
+- Blood glucose increased: GCGR, medium, through hepatic glycogenolysis.
+- Hypoglycaemia: GCGR and GIPR, low. It rests on a rebound or incretin-driven insulin effect.
+- Arthralgia, Bone pain: PTH1R, low, since PTH1R is uncertain.
+- Hypotension, Headache and Dizziness: low.
+- Thyroid neoplasm: low, severe.

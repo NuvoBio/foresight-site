@@ -5,6 +5,8 @@
 // `npm run build` ships them as they are. Only those two folders are linked, never the
 // skein root (it holds .env and the source stores).
 // SKEIN_DIR defaults to ../skein next to this site. Runs before dev and build.
+// When skein lacks a folder's key file (kg.sqlite, predictions/), for example in the GitHub Pages build,
+// which has no skein checkout, the committed copy in static/skein-snapshot/<name> is linked instead.
 import { existsSync, lstatSync, mkdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,10 +20,20 @@ const links = {
 };
 
 const dest = resolve(root, 'static/skein');
+const snapshot = resolve(root, 'static/skein-snapshot');
 mkdirSync(dest, { recursive: true });
+/** @type {Record<string, string>} */
+const used = {};
+/** the file each folder must hold to count as present */
+const key = { kg: 'kg.sqlite', reports: 'predictions' };
 for (const [name, rel] of Object.entries(links)) {
 	const link = resolve(dest, name);
-	const target = resolve(skein, rel);
+	let target = resolve(skein, rel);
+	const fallback = resolve(snapshot, name);
+	if (!existsSync(resolve(target, key[name])) && existsSync(resolve(fallback, key[name]))) {
+		console.warn(`[skein] ${resolve(target, key[name])} not found; using the snapshot in static/skein-snapshot/${name}`);
+		target = fallback;
+	}
 	try {
 		if (lstatSync(link)) rmSync(link, { recursive: true, force: true });
 	} catch {
@@ -32,10 +44,11 @@ for (const [name, rel] of Object.entries(links)) {
 		continue;
 	}
 	symlinkSync(target, link, 'dir');
+	used[name] = target;
 	console.log(`[skein] static/skein/${name} -> ${target}`);
 }
 
 // prediction runs for the explorer (served live by vite.config.ts during dev)
-const index = buildPredictionIndex(resolve(skein, links.reports));
+const index = buildPredictionIndex(used.reports ?? resolve(skein, links.reports));
 writeFileSync(resolve(dest, 'predictions-index.json'), JSON.stringify(index, null, 1) + '\n');
 console.log(`[skein] predictions-index.json: ${index.runs.length} prediction run(s)`);

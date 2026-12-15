@@ -1,0 +1,3329 @@
+{
+  "peptide": "Nesiritide",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "kg_multihop_6",
+  "created": "2026-11-27T16:57:57+00:00",
+  "kg": {
+    "built_at": "2026-11-27T16:43:50+00:00",
+    "nodes": 14085,
+    "edges": 30320
+  },
+  "settings": {
+    "max_proteins": 60,
+    "max_hops": 2,
+    "max_paths": 150,
+    "per_protein": 12,
+    "outcome_share": 0.6,
+    "include_membership": false,
+    "max_tool_calls": 20,
+    "min_tool_calls": 6,
+    "prefer_accessible": true,
+    "proteins_reachable": 60,
+    "intended_targets": [],
+    "intended_action": null,
+    "peptide_blinded": true
+  },
+  "usage": {
+    "input_tokens": 495795,
+    "output_tokens": 7143,
+    "requests": 9,
+    "tool_choice_refused": true,
+    "tool_nudges": 1
+  },
+  "error": "",
+  "record_error": "",
+  "predictions": [
+    {
+      "ae": "Diarrhoea",
+      "frequency_pct": 15.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Abdominal pain",
+      "frequency_pct": 6.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Abdominal distension",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Flatulence",
+      "frequency_pct": 4.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Hypotension",
+      "frequency_pct": 10.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Dizziness",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Headache",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate"
+    }
+  ],
+  "overall_severity": "92% mild/moderate, 8% severe, 0% fatal",
+  "records": [
+    {
+      "ae": "Diarrhoea",
+      "frequency_pct": 15.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GUCY2C"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support",
+        "direct_target_effect"
+      ],
+      "kg_paths": [
+        [
+          "e6430",
+          "e13058",
+          "e13066"
+        ]
+      ],
+      "inferred_hops": [
+        "cGMP -> intestinal fluid secretion -> diarrhoea"
+      ],
+      "mechanism": "GUCY2C agonism raises cGMP, which increases intestinal chloride and fluid secretion and transit, causing diarrhoea.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P25092",
+            "type": "protein",
+            "name": "Guanylyl cyclase C",
+            "degree": 20,
+            "gene": "GUCY2C",
+            "accession": "P25092"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103867",
+            "type": "drug",
+            "name": "PLECANATIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:diarrhoea",
+            "type": "adverse_event",
+            "name": "Diarrhoea",
+            "degree": 89,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6430",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "shortlist",
+            "rank": 29.0,
+            "score": 48.5513
+          },
+          {
+            "edge_id": "e13058",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13066",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:diarrhoea",
+            "target_name": "Diarrhoea",
+            "origin": "faers",
+            "percent": "19.5%",
+            "reports": "405 of 2078 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Abdominal pain",
+      "frequency_pct": 6.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GUCY2C"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e6430",
+          "e13058",
+          "e13062"
+        ]
+      ],
+      "inferred_hops": [
+        "increased intestinal secretion and motility -> cramping pain"
+      ],
+      "mechanism": "Increased intestinal fluid and motility cause cramping abdominal pain.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P25092",
+            "type": "protein",
+            "name": "Guanylyl cyclase C",
+            "degree": 20,
+            "gene": "GUCY2C",
+            "accession": "P25092"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103867",
+            "type": "drug",
+            "name": "PLECANATIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:abdominalpain",
+            "type": "adverse_event",
+            "name": "Abdominal pain",
+            "degree": 40,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6430",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "shortlist",
+            "rank": 29.0,
+            "score": 48.5513
+          },
+          {
+            "edge_id": "e13058",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13062",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominalpain",
+            "target_name": "Abdominal pain",
+            "origin": "faers",
+            "percent": "5.44%",
+            "reports": "113 of 2078 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Abdominal distension",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GUCY2C"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e6430",
+          "e13058",
+          "e13060"
+        ]
+      ],
+      "inferred_hops": [
+        "intestinal secretion -> gas and fluid retention -> distension"
+      ],
+      "mechanism": "Increased intestinal secretion and altered transit cause distension.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P25092",
+            "type": "protein",
+            "name": "Guanylyl cyclase C",
+            "degree": 20,
+            "gene": "GUCY2C",
+            "accession": "P25092"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103867",
+            "type": "drug",
+            "name": "PLECANATIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:abdominaldistension",
+            "type": "adverse_event",
+            "name": "Abdominal distension",
+            "degree": 9,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6430",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "shortlist",
+            "rank": 29.0,
+            "score": 48.5513
+          },
+          {
+            "edge_id": "e13058",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13060",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominaldistension",
+            "target_name": "Abdominal distension",
+            "origin": "faers",
+            "percent": "5.77%",
+            "reports": "120 of 2078 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Flatulence",
+      "frequency_pct": 4.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GUCY2C"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e6430",
+          "e13058",
+          "e13072"
+        ]
+      ],
+      "inferred_hops": [
+        "altered intestinal transit -> flatulence"
+      ],
+      "mechanism": "Altered intestinal transit increases gas.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P25092",
+            "type": "protein",
+            "name": "Guanylyl cyclase C",
+            "degree": 20,
+            "gene": "GUCY2C",
+            "accession": "P25092"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103867",
+            "type": "drug",
+            "name": "PLECANATIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:flatulence",
+            "type": "adverse_event",
+            "name": "Flatulence",
+            "degree": 8,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6430",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "shortlist",
+            "rank": 29.0,
+            "score": 48.5513
+          },
+          {
+            "edge_id": "e13058",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13072",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:flatulence",
+            "target_name": "Flatulence",
+            "origin": "faers",
+            "percent": "3.42%",
+            "reports": "71 of 2078 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Hypotension",
+      "frequency_pct": 10.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "NPR1",
+        "NPR2",
+        "NPR3"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "physiological_process_effect",
+        "convergent_multi_protein_effect"
+      ],
+      "kg_paths": [
+        [
+          "e6402",
+          "e12869"
+        ]
+      ],
+      "inferred_hops": [
+        "NPR1 agonism -> cGMP -> vasodilation and natriuresis -> hypotension"
+      ],
+      "mechanism": "Natriuretic peptide receptor activation raises cGMP, causing vasodilation and volume loss and lowering blood pressure.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P16066",
+            "type": "protein",
+            "name": "Atrial natriuretic peptide receptor 1",
+            "degree": 41,
+            "gene": "NPR1",
+            "accession": "P16066"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201668",
+            "type": "drug",
+            "name": "NESIRITIDE",
+            "degree": 1,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6402",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P16066",
+            "target_name": "NPR1",
+            "origin": "shortlist",
+            "rank": 1.0,
+            "score": 183.0255
+          },
+          {
+            "edge_id": "e12869",
+            "source": "chembl:CHEMBL1201668",
+            "source_name": "NESIRITIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P16066",
+            "target_name": "NPR1",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Dizziness",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "NPR1",
+        "GUCY2C"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e6430",
+          "e13058",
+          "e13067"
+        ]
+      ],
+      "inferred_hops": [
+        "hypotension -> cerebral hypoperfusion -> dizziness"
+      ],
+      "mechanism": "Hypotension or volume depletion causes dizziness.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P25092",
+            "type": "protein",
+            "name": "Guanylyl cyclase C",
+            "degree": 20,
+            "gene": "GUCY2C",
+            "accession": "P25092"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103867",
+            "type": "drug",
+            "name": "PLECANATIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:dizziness",
+            "type": "adverse_event",
+            "name": "Dizziness",
+            "degree": 89,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6430",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "shortlist",
+            "rank": 29.0,
+            "score": 48.5513
+          },
+          {
+            "edge_id": "e13058",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13067",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dizziness",
+            "target_name": "Dizziness",
+            "origin": "faers",
+            "percent": "4.91%",
+            "reports": "102 of 2078 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Headache",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "NPR1",
+        "GUCY2C"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e6430",
+          "e13058",
+          "e13073"
+        ]
+      ],
+      "inferred_hops": [
+        "cGMP vasodilation -> cranial vessel dilation -> headache"
+      ],
+      "mechanism": "cGMP-mediated vasodilation can cause headache.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Nesiritide",
+            "type": "peptide",
+            "name": "Nesiritide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P25092",
+            "type": "protein",
+            "name": "Guanylyl cyclase C",
+            "degree": 20,
+            "gene": "GUCY2C",
+            "accession": "P25092"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103867",
+            "type": "drug",
+            "name": "PLECANATIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:headache",
+            "type": "adverse_event",
+            "name": "Headache",
+            "degree": 107,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e6430",
+            "source": "peptide:Nesiritide",
+            "source_name": "Nesiritide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "shortlist",
+            "rank": 29.0,
+            "score": 48.5513
+          },
+          {
+            "edge_id": "e13058",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P25092",
+            "target_name": "GUCY2C",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13073",
+            "source": "chembl:CHEMBL2103867",
+            "source_name": "PLECANATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:headache",
+            "target_name": "Headache",
+            "origin": "faers",
+            "percent": "5.2%",
+            "reports": "108 of 2078 reports"
+          }
+        ]
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "kg_paths",
+      "args": {
+        "node_id": "uniprot:P16066",
+        "end_type": "adverse_event"
+      },
+      "error": null,
+      "nodes": [],
+      "edges": []
+    },
+    {
+      "tool": "kg_search",
+      "args": {
+        "text": "NPR1"
+      },
+      "error": null,
+      "nodes": [
+        "uniprot:P16066"
+      ],
+      "edges": []
+    },
+    {
+      "tool": "kg_neighbours",
+      "args": {
+        "node_id": "uniprot:P16066",
+        "node_type": "drug"
+      },
+      "error": null,
+      "nodes": [
+        "chembl:CHEMBL1643388",
+        "chembl:CHEMBL1643389",
+        "chembl:CHEMBL2104386",
+        "chembl:CHEMBL264744",
+        "chembl:CHEMBL294263",
+        "chembl:CHEMBL304191",
+        "chembl:CHEMBL384862",
+        "chembl:CHEMBL405572",
+        "chembl:CHEMBL405854",
+        "chembl:CHEMBL4061575",
+        "chembl:CHEMBL407206",
+        "chembl:CHEMBL4089697",
+        "chembl:CHEMBL409400",
+        "chembl:CHEMBL4097422",
+        "chembl:CHEMBL4099832",
+        "chembl:CHEMBL411542",
+        "chembl:CHEMBL414517",
+        "chembl:CHEMBL4297320",
+        "chembl:CHEMBL439465",
+        "chembl:CHEMBL59028",
+        "chembl:CHEMBL61383",
+        "peptide:intervention",
+        "uniprot:P16066"
+      ],
+      "edges": [
+        "e12869",
+        "e12870",
+        "e12873",
+        "e15612",
+        "e15613",
+        "e15614",
+        "e15615",
+        "e15616",
+        "e15618",
+        "e15619",
+        "e15620",
+        "e15622",
+        "e15623",
+        "e15626",
+        "e15627",
+        "e15628",
+        "e15630",
+        "e15632",
+        "e15634",
+        "e15636",
+        "e15638",
+        "e15639"
+      ]
+    },
+    {
+      "tool": "kg_neighbours",
+      "args": {
+        "node_id": "chembl:CHEMBL2104386"
+      },
+      "error": null,
+      "nodes": [
+        "chembl:CHEMBL2104386",
+        "uniprot:P16066",
+        "uniprot:P17342",
+        "uniprot:P20594"
+      ],
+      "edges": [
+        "e12870",
+        "e12871",
+        "e12872"
+      ]
+    },
+    {
+      "tool": "kg_neighbours",
+      "args": {
+        "node_id": "chembl:CHEMBL4297320"
+      },
+      "error": null,
+      "nodes": [
+        "chembl:CHEMBL4297320",
+        "uniprot:P16066"
+      ],
+      "edges": [
+        "e12873"
+      ]
+    },
+    {
+      "tool": "kg_neighbours",
+      "args": {
+        "node_id": "uniprot:P20594",
+        "node_type": "drug",
+        "origin": "chembl"
+      },
+      "error": null,
+      "nodes": [
+        "chembl:CHEMBL2104386",
+        "chembl:CHEMBL3707276",
+        "uniprot:P20594"
+      ],
+      "edges": [
+        "e12872",
+        "e13055"
+      ]
+    },
+    {
+      "tool": "kg_neighbours",
+      "args": {
+        "node_id": "chembl:CHEMBL3707276"
+      },
+      "error": null,
+      "nodes": [
+        "chembl:CHEMBL3707276",
+        "uniprot:P20594"
+      ],
+      "edges": [
+        "e13055"
+      ]
+    }
+  ],
+  "paths_given": [
+    {
+      "id": "P1",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22956",
+        "e22954"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:hypoglycaemia"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P2",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22956",
+        "e22955"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:hypoglycaemia"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P3",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22956",
+        "e22959"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:walleriandegenerationofnerve"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P4",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22956",
+        "e22960"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:mitogenicity"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P5",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22957",
+        "e22954"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:hypoglycaemia"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P6",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22957",
+        "e22955"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:hypoglycaemia"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P7",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22957",
+        "e22959"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:walleriandegenerationofnerve"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P8",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22957",
+        "e22960"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin",
+        "adverse_event:mitogenicity"
+      ],
+      "score": 4.6358
+    },
+    {
+      "id": "P9",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e25227",
+        "e25224"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "drug:pnu145156e",
+        "adverse_event:thrombophlebitis"
+      ],
+      "score": 2.9317
+    },
+    {
+      "id": "P10",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e25227",
+        "e25225"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "drug:pnu145156e",
+        "adverse_event:pulmonaryembolism"
+      ],
+      "score": 2.9317
+    },
+    {
+      "id": "P11",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e25227",
+        "e25226"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "drug:pnu145156e",
+        "adverse_event:dyspnea"
+      ],
+      "score": 2.9317
+    },
+    {
+      "id": "P12",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22020"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "adverse_event:myocardialinfarction"
+      ],
+      "score": 2.9247
+    },
+    {
+      "id": "P13",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22021"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "adverse_event:myocardialinfarction"
+      ],
+      "score": 2.9247
+    },
+    {
+      "id": "P14",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22023"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "phenotype:weightloss"
+      ],
+      "score": 2.9247
+    },
+    {
+      "id": "P15",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22027"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "adverse_event:stroke"
+      ],
+      "score": 2.9247
+    },
+    {
+      "id": "P16",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13059"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:abdominaldiscomfort"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P17",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13060"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:abdominaldistension"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P18",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13061"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:abdominalpainupper"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P19",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13062"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:abdominalpain"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P20",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13064"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:covid19"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P21",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13065"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:death"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P22",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13066"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:diarrhoea"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P23",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13067"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:dizziness"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P24",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13069"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:dyspnoea"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P25",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13070"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:fall"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P26",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13072"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:flatulence"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P27",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e13058",
+        "e13073"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "chembl:CHEMBL2103867",
+        "adverse_event:headache"
+      ],
+      "score": 1.7395
+    },
+    {
+      "id": "P28",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13042"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:carcinogenicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P29",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13043"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:carcinogenicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P30",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13044"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:dermatologicaltoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P31",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13045"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:dermatologicaltoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P32",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13048"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:hematologicaltoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P33",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13049"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:hepatotoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P34",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13050"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:hepatotoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P35",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13051"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:hepatotoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P36",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13052"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:hepatotoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P37",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13054"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:occulartoxicity"
+      ],
+      "score": 1.7347
+    },
+    {
+      "id": "P38",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11073"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:abdominalpain"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P39",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11076"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:cerebralhaemorrhage"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P40",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11077"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:death"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P41",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11078"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:deepveinthrombosis"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P42",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11079"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:diarrhoea"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P43",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11081"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:druginteraction"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P44",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11082"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:dyspnoea"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P45",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11083"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:haematoma"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P46",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e11072",
+        "e11084"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "chembl:CHEMBL1201202",
+        "adverse_event:haemoglobindecreased"
+      ],
+      "score": 1.7323
+    },
+    {
+      "id": "P47",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e29882",
+        "e22511"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "protein:peroxisomeproliferatoractivatedreceptorgamma",
+        "drug:gw9662"
+      ],
+      "score": 1.5453
+    },
+    {
+      "id": "P48",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e29882",
+        "e25210"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "protein:peroxisomeproliferatoractivatedreceptorgamma",
+        "drug:pioglitazone"
+      ],
+      "score": 1.5453
+    },
+    {
+      "id": "P49",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e29882",
+        "e25211"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "protein:peroxisomeproliferatoractivatedreceptorgamma",
+        "drug:pioglitazone"
+      ],
+      "score": 1.5453
+    },
+    {
+      "id": "P50",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e29882",
+        "e26017"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "protein:peroxisomeproliferatoractivatedreceptorgamma",
+        "drug:ro415253"
+      ],
+      "score": 1.5453
+    },
+    {
+      "id": "P51",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e23467"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "drug:linaclotide"
+      ],
+      "score": 1.1965
+    },
+    {
+      "id": "P52",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e23468"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "drug:linaclotide"
+      ],
+      "score": 1.1965
+    },
+    {
+      "id": "P53",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e23471"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "drug:linaclotide"
+      ],
+      "score": 1.1965
+    },
+    {
+      "id": "P54",
+      "protein": "uniprot:P43235",
+      "rank": 54.0,
+      "edges": [
+        "e6455",
+        "e19677"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P43235",
+        "drug:benzoylaconitine"
+      ],
+      "score": 1.1925
+    },
+    {
+      "id": "P55",
+      "protein": "uniprot:O95622",
+      "rank": 106.0,
+      "edges": [
+        "e6507",
+        "e7836"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O95622",
+        "tissue:nucleusaccumben"
+      ],
+      "score": 1.1893
+    },
+    {
+      "id": "P56",
+      "protein": "uniprot:O95622",
+      "rank": 106.0,
+      "edges": [
+        "e6507",
+        "e7837"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O95622",
+        "tissue:dorsalstriatum"
+      ],
+      "score": 1.1893
+    },
+    {
+      "id": "P57",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22956"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin"
+      ],
+      "score": 1.1887
+    },
+    {
+      "id": "P58",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22957"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:insulin"
+      ],
+      "score": 1.1887
+    },
+    {
+      "id": "P59",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22006"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "pathway:grkgbetagammaactivity"
+      ],
+      "score": 0.9749
+    },
+    {
+      "id": "P60",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22018"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "pathway:giosignaling"
+      ],
+      "score": 0.9749
+    },
+    {
+      "id": "P61",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22019"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "pathway:giosignaling"
+      ],
+      "score": 0.9749
+    },
+    {
+      "id": "P62",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e22009",
+        "e22022"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "drug:excenatide",
+        "biological_process:clotdynamic"
+      ],
+      "score": 0.9749
+    },
+    {
+      "id": "P63",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e29882",
+        "e26872"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "protein:peroxisomeproliferatoractivatedreceptorgamma",
+        "drug:tamoxifen"
+      ],
+      "score": 0.9749
+    },
+    {
+      "id": "P64",
+      "protein": "uniprot:P05121",
+      "rank": 124.0,
+      "edges": [
+        "e6525",
+        "e29882",
+        "e27038"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05121",
+        "protein:peroxisomeproliferatoractivatedreceptorgamma",
+        "drug:tesaglitazar"
+      ],
+      "score": 0.9749
+    },
+    {
+      "id": "P65",
+      "protein": "uniprot:P48052",
+      "rank": 43.0,
+      "edges": [
+        "e6444",
+        "e7074"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P48052",
+        "adverse_event:pancreatitis"
+      ],
+      "score": 0.9238
+    },
+    {
+      "id": "P66",
+      "protein": "uniprot:P25092",
+      "rank": 29.0,
+      "edges": [
+        "e6430",
+        "e7030"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P25092",
+        "biological_process:cyclicguanosinemonophosphatecgmp"
+      ],
+      "score": 0.7549
+    },
+    {
+      "id": "P67",
+      "protein": "uniprot:P01008",
+      "rank": 65.0,
+      "edges": [
+        "e6466",
+        "e25227"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01008",
+        "drug:pnu145156e"
+      ],
+      "score": 0.7517
+    },
+    {
+      "id": "P68",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10814"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:cardiacarrest"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P69",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10815"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:cardiorespiratoryarrest"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P70",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10816"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:conditionaggravated"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P71",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10817"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:death"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P72",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10818"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:devicedeliverysystemissue"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P73",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10819"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:devicefailure"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P74",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10820"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:deviceissue"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P75",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10821"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:devicemalfunction"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P76",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10822"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:drugineffectiveforunapprovedindication"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P77",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10824"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:hypotension"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P78",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10825"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:hypoxia"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P79",
+      "protein": "uniprot:O75343",
+      "rank": 27.0,
+      "edges": [
+        "e6428",
+        "e10810",
+        "e10826"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O75343",
+        "chembl:CHEMBL1200689",
+        "adverse_event:multipleorgandysfunctionsyndrome"
+      ],
+      "score": 0.7496
+    },
+    {
+      "id": "P80",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13053"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:nephrotoxicity"
+      ],
+      "score": 0.7471
+    },
+    {
+      "id": "P81",
+      "protein": "uniprot:P43235",
+      "rank": 54.0,
+      "edges": [
+        "e6455",
+        "e7158"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P43235",
+        "phenotype:boneerosion"
+      ],
+      "score": 0.7155
+    },
+    {
+      "id": "P82",
+      "protein": "uniprot:P00488",
+      "rank": 76.0,
+      "edges": [
+        "e6477",
+        "e7276"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P00488",
+        "phenotype:diffusebleeding"
+      ],
+      "score": 0.7144
+    },
+    {
+      "id": "P83",
+      "protein": "uniprot:P01009",
+      "rank": 89.0,
+      "edges": [
+        "e6490",
+        "e7370"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01009",
+        "adverse_event:cytolytictcellresponsetoalpha1antitrypsintransgenepolymorphism"
+      ],
+      "score": 0.714
+    },
+    {
+      "id": "P84",
+      "protein": "uniprot:O60266",
+      "rank": 108.0,
+      "edges": [
+        "e6509",
+        "e7914"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O60266",
+        "adverse_event:reproductivetoxicity"
+      ],
+      "score": 0.7135
+    },
+    {
+      "id": "P85",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e12869"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL1201668"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P86",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e12873"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL4297320"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P87",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15609"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "bindingdb:50230986"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P88",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15610"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "bindingdb:50262475"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P89",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15611"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "bindingdb:50452476"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P90",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15612"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL407206"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P91",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15613"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL4097422"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P92",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15614"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL4099832"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P93",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15615"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL439465"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P94",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15616"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL405572"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P95",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15617"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "bindingdb:50452475"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P96",
+      "protein": "uniprot:P16066",
+      "rank": 1.0,
+      "edges": [
+        "e6402",
+        "e15618"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P16066",
+        "chembl:CHEMBL409400"
+      ],
+      "score": 0.7
+    },
+    {
+      "id": "P97",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e13055"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "chembl:CHEMBL3707276"
+      ],
+      "score": 0.6742
+    },
+    {
+      "id": "P98",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e15715"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "chembl:CHEMBL3349623"
+      ],
+      "score": 0.6742
+    },
+    {
+      "id": "P99",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e15716"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "chembl:CHEMBL413432"
+      ],
+      "score": 0.6742
+    },
+    {
+      "id": "P100",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e15717"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "chembl:CHEMBL3349961"
+      ],
+      "score": 0.6742
+    },
+    {
+      "id": "P101",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e15718"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "chembl:CHEMBL3349622"
+      ],
+      "score": 0.6742
+    },
+    {
+      "id": "P102",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e15719"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "chembl:CHEMBL3349651"
+      ],
+      "score": 0.6742
+    },
+    {
+      "id": "P103",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15641"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254108"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P104",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15642"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254062"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P105",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15643"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254060"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P106",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15644"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254096"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P107",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15645"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254091"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P108",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15646"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254094"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P109",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15647"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254106"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P110",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15648"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254061"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P111",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15649"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254095"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P112",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15650"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254089"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P113",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15651"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254093"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P114",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e15652"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "bindingdb:50254081"
+      ],
+      "score": 0.6571
+    },
+    {
+      "id": "P115",
+      "protein": "uniprot:O15296",
+      "rank": 14.0,
+      "edges": [
+        "e6415",
+        "e14768"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O15296",
+        "bindingdb:50572160"
+      ],
+      "score": 0.6479
+    },
+    {
+      "id": "P116",
+      "protein": "uniprot:O15296",
+      "rank": 14.0,
+      "edges": [
+        "e6415",
+        "e14769"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O15296",
+        "bindingdb:697971"
+      ],
+      "score": 0.6479
+    },
+    {
+      "id": "P117",
+      "protein": "uniprot:O15296",
+      "rank": 14.0,
+      "edges": [
+        "e6415",
+        "e14770"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O15296",
+        "bindingdb:68853"
+      ],
+      "score": 0.6479
+    },
+    {
+      "id": "P118",
+      "protein": "uniprot:O15296",
+      "rank": 14.0,
+      "edges": [
+        "e6415",
+        "e14771"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O15296",
+        "bindingdb:50572161"
+      ],
+      "score": 0.6479
+    },
+    {
+      "id": "P119",
+      "protein": "uniprot:O15296",
+      "rank": 14.0,
+      "edges": [
+        "e6415",
+        "e14772"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O15296",
+        "bindingdb:50572162"
+      ],
+      "score": 0.6479
+    },
+    {
+      "id": "P120",
+      "protein": "uniprot:O15296",
+      "rank": 14.0,
+      "edges": [
+        "e6415",
+        "e14773"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O15296",
+        "bindingdb:50572159"
+      ],
+      "score": 0.6479
+    },
+    {
+      "id": "P121",
+      "protein": "uniprot:P80188",
+      "rank": 15.0,
+      "edges": [
+        "e6416",
+        "e16868"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P80188",
+        "bindingdb:104012"
+      ],
+      "score": 0.6475
+    },
+    {
+      "id": "P122",
+      "protein": "uniprot:P80188",
+      "rank": 15.0,
+      "edges": [
+        "e6416",
+        "e16869"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P80188",
+        "bindingdb:104014"
+      ],
+      "score": 0.6475
+    },
+    {
+      "id": "P123",
+      "protein": "uniprot:P80188",
+      "rank": 15.0,
+      "edges": [
+        "e6416",
+        "e16870"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P80188",
+        "bindingdb:104011"
+      ],
+      "score": 0.6475
+    },
+    {
+      "id": "P124",
+      "protein": "uniprot:P80188",
+      "rank": 15.0,
+      "edges": [
+        "e6416",
+        "e16871"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P80188",
+        "bindingdb:104013"
+      ],
+      "score": 0.6475
+    },
+    {
+      "id": "P125",
+      "protein": "uniprot:P43235",
+      "rank": 54.0,
+      "edges": [
+        "e6455",
+        "e19677",
+        "e19678"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P43235",
+        "drug:benzoylaconitine",
+        "disease:osteoarthritis"
+      ],
+      "score": 0.5998
+    },
+    {
+      "id": "P126",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e6920"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "kegg:H02543"
+      ],
+      "score": 0.5779
+    },
+    {
+      "id": "P127",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e6921"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "kegg:H00470"
+      ],
+      "score": 0.5779
+    },
+    {
+      "id": "P128",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e6922"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "kegg:H02679"
+      ],
+      "score": 0.5779
+    },
+    {
+      "id": "P129",
+      "protein": "uniprot:P20594",
+      "rank": 2.0,
+      "edges": [
+        "e6403",
+        "e6923"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P20594",
+        "kegg:H02681"
+      ],
+      "score": 0.5779
+    },
+    {
+      "id": "P130",
+      "protein": "uniprot:P17342",
+      "rank": 5.0,
+      "edges": [
+        "e6406",
+        "e6929"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P17342",
+        "kegg:H02654"
+      ],
+      "score": 0.5632
+    },
+    {
+      "id": "P131",
+      "protein": "uniprot:Q02846",
+      "rank": 20.0,
+      "edges": [
+        "e6421",
+        "e6983"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q02846",
+        "kegg:H01768"
+      ],
+      "score": 0.5537
+    },
+    {
+      "id": "P132",
+      "protein": "uniprot:Q02846",
+      "rank": 20.0,
+      "edges": [
+        "e6421",
+        "e6985"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q02846",
+        "kegg:H00787"
+      ],
+      "score": 0.5537
+    },
+    {
+      "id": "P133",
+      "protein": "uniprot:Q02846",
+      "rank": 20.0,
+      "edges": [
+        "e6421",
+        "e6986"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q02846",
+        "kegg:H00837"
+      ],
+      "score": 0.5537
+    },
+    {
+      "id": "P134",
+      "protein": "uniprot:P43235",
+      "rank": 54.0,
+      "edges": [
+        "e6455",
+        "e7149"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P43235",
+        "kegg:H00273"
+      ],
+      "score": 0.5504
+    },
+    {
+      "id": "P135",
+      "protein": "uniprot:P14923",
+      "rank": 68.0,
+      "edges": [
+        "e6469",
+        "e7229"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P14923",
+        "kegg:H00293"
+      ],
+      "score": 0.5498
+    },
+    {
+      "id": "P136",
+      "protein": "uniprot:P14923",
+      "rank": 68.0,
+      "edges": [
+        "e6469",
+        "e7230"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P14923",
+        "kegg:H00669"
+      ],
+      "score": 0.5498
+    },
+    {
+      "id": "P137",
+      "protein": "uniprot:Q99574",
+      "rank": 72.0,
+      "edges": [
+        "e6473",
+        "e7255"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q99574",
+        "kegg:H01212"
+      ],
+      "score": 0.5497
+    },
+    {
+      "id": "P138",
+      "protein": "uniprot:P00488",
+      "rank": 76.0,
+      "edges": [
+        "e6477",
+        "e7270"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P00488",
+        "kegg:H00945"
+      ],
+      "score": 0.5496
+    },
+    {
+      "id": "P139",
+      "protein": "uniprot:P00488",
+      "rank": 76.0,
+      "edges": [
+        "e6477",
+        "e7271"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P00488",
+        "kegg:H01730"
+      ],
+      "score": 0.5496
+    },
+    {
+      "id": "P140",
+      "protein": "uniprot:Q8N4T0",
+      "rank": 82.0,
+      "edges": [
+        "e6483",
+        "e7288"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q8N4T0",
+        "kegg:H00809"
+      ],
+      "score": 0.5494
+    },
+    {
+      "id": "P141",
+      "protein": "uniprot:Q8N4T0",
+      "rank": 82.0,
+      "edges": [
+        "e6483",
+        "e7289"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q8N4T0",
+        "kegg:H00783"
+      ],
+      "score": 0.5494
+    },
+    {
+      "id": "P142",
+      "protein": "uniprot:P01009",
+      "rank": 89.0,
+      "edges": [
+        "e6490",
+        "e7362"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01009",
+        "kegg:H01103"
+      ],
+      "score": 0.5492
+    },
+    {
+      "id": "P143",
+      "protein": "uniprot:P01009",
+      "rank": 89.0,
+      "edges": [
+        "e6490",
+        "e7363"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P01009",
+        "kegg:H01714"
+      ],
+      "score": 0.5492
+    },
+    {
+      "id": "P144",
+      "protein": "uniprot:O43306",
+      "rank": 93.0,
+      "edges": [
+        "e6494",
+        "e7498"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O43306",
+        "kegg:H00865"
+      ],
+      "score": 0.5492
+    },
+    {
+      "id": "P145",
+      "protein": "uniprot:P05543",
+      "rank": 102.0,
+      "edges": [
+        "e6503",
+        "e7707"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P05543",
+        "kegg:H03123"
+      ],
+      "score": 0.549
+    },
+    {
+      "id": "P146",
+      "protein": "uniprot:O95622",
+      "rank": 106.0,
+      "edges": [
+        "e6507",
+        "e7818"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O95622",
+        "kegg:H02389"
+      ],
+      "score": 0.5489
+    },
+    {
+      "id": "P147",
+      "protein": "uniprot:O60266",
+      "rank": 108.0,
+      "edges": [
+        "e6509",
+        "e7896"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O60266",
+        "kegg:H02106"
+      ],
+      "score": 0.5489
+    },
+    {
+      "id": "P148",
+      "protein": "uniprot:Q16610",
+      "rank": 119.0,
+      "edges": [
+        "e6520",
+        "e7928"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:Q16610",
+        "kegg:H00883"
+      ],
+      "score": 0.5487
+    },
+    {
+      "id": "P149",
+      "protein": "uniprot:O60266",
+      "rank": 108.0,
+      "edges": [
+        "e6509",
+        "e7913"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:O60266",
+        "disease:obesity"
+      ],
+      "score": 0.4502
+    },
+    {
+      "id": "P150",
+      "protein": "uniprot:P18054",
+      "rank": 48.0,
+      "edges": [
+        "e6449",
+        "e13041",
+        "e13046"
+      ],
+      "nodes": [
+        "peptide:Nesiritide",
+        "uniprot:P18054",
+        "chembl:CHEMBL340978",
+        "adverse_event:gastrointestinaltoxicity"
+      ],
+      "score": 0.4337
+    }
+  ],
+  "explored": {
+    "nodes_shown": 159,
+    "edges_shown": 175,
+    "nodes_from_tools": [
+      "chembl:CHEMBL1643388",
+      "chembl:CHEMBL1643389",
+      "chembl:CHEMBL2104386",
+      "chembl:CHEMBL264744",
+      "chembl:CHEMBL294263",
+      "chembl:CHEMBL304191",
+      "chembl:CHEMBL384862",
+      "chembl:CHEMBL405854",
+      "chembl:CHEMBL4061575",
+      "chembl:CHEMBL4089697",
+      "chembl:CHEMBL411542",
+      "chembl:CHEMBL414517",
+      "chembl:CHEMBL59028",
+      "chembl:CHEMBL61383",
+      "peptide:intervention"
+    ],
+    "edges_from_tools": [
+      "e12870",
+      "e12871",
+      "e12872",
+      "e15619",
+      "e15620",
+      "e15622",
+      "e15623",
+      "e15626",
+      "e15627",
+      "e15628",
+      "e15630",
+      "e15632",
+      "e15634",
+      "e15636",
+      "e15638",
+      "e15639"
+    ],
+    "edges_cited": [
+      "e12869",
+      "e13058",
+      "e13060",
+      "e13062",
+      "e13066",
+      "e13067",
+      "e13072",
+      "e13073",
+      "e6402",
+      "e6430"
+    ],
+    "nodes_cited": [
+      "adverse_event:abdominaldistension",
+      "adverse_event:abdominalpain",
+      "adverse_event:diarrhoea",
+      "adverse_event:dizziness",
+      "adverse_event:flatulence",
+      "adverse_event:headache",
+      "chembl:CHEMBL1201668",
+      "chembl:CHEMBL2103867",
+      "peptide:Nesiritide",
+      "uniprot:P16066",
+      "uniprot:P25092"
+    ],
+    "edges_cited_from_tools": []
+  }
+}
