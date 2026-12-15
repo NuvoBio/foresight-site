@@ -1,0 +1,19 @@
+Assumption: the intervention is a peptide-like agent that cannot cross the plasma membrane. The graph names "Cotadutide" as the intervention, but I am treating it as a novel agent and not using that name for inference. Its intended target is not stated in the protein contexts. The list contains many class B GPCRs (GCGR, GIPR, GLP2R, SCTR, VIPR1/2, ADCYAP1R1, GHRHR, PTH1R, PTH2R). These are cell-surface proteins that bind peptides, so a peptide agent with glucagon/incretin-like pharmacology plausibly acts on them.
+
+Triage:
+- GCGR: likely perturbed. It is a cell-surface receptor and the top-ranked class B GPCR in the list. Glucagon binds it (e2437).
+- GIPR: likely perturbed. It is a cell-surface incretin receptor. Literature links GIPR to medullary thyroid cancer, though that link is rodent-derived and speculative in humans (e278, e279).
+- GLP2R, SCTR, VIPR1, VIPR2, ADCYAP1R1, GHRHR, PTH1R, PTH2R: uncertain. Each is a cell-surface class B GPCR, but nothing beyond the prediction supports an interaction. I carry no adverse event forward from them. Prediction here is mostly from family homology.
+- 14-3-3 proteins (YWHA*, SFN), SEC13/16/23, CAPZ, NCK, CRK, SH3KBP1, BRD2/3/4, histones, CBX3, TAF9, RNF2, KIFC3: unlikely perturbed. They are intracellular or housekeeping proteins, and a peptide cannot cross the membrane to reach them. They are probably prediction artefacts.
+- C8G, C4BPB, PSG8: secreted proteins, so accessible, but there is no precedent or mechanism for an interaction. Unlikely perturbed.
+- TMEM255A/B: uncertain, with no function-based reason for an adverse event.
+
+Adverse events from GCGR and GIPR agonism, extending to other incretin-like receptors:
+- Nausea and vomiting: GIPR/GCGR agonism acts on brainstem area postrema and slows gastric emptying. The graph has no direct edge for this, so the chain is inferred physiology.
+- Decreased appetite follows from the same central and gastric effects.
+- Hyperglycaemia: GCGR agonism raises hepatic glucose output through glycogenolysis and gluconeogenesis, so it is plausible early on. Glucagon's use to treat severe hypoglycaemia supports it (e2436, e2437).
+- Medullary thyroid cancer: a GIPR link exists (e278, e279), but it is rodent-based. It is weak and low confidence.
+
+I rate all of these as medium or low confidence because the direction of perturbation is assumed and the frequencies are estimates with no quantitative reference.
+
+Cross-protein: GCGR and GIPR converge on nausea and vomiting. Opposing effects on glucose are possible, since GIPR agonism lowers glucose while GCGR agonism raises it.

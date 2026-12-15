@@ -1,0 +1,76 @@
+The intervention appears to be a peptide: the KG paths name it Cotadutide, but I treat it as a novel agent and reason only from the proteins. I assume it cannot cross the plasma membrane.
+
+Step 1: Triage
+
+Likely perturbed (cell-surface class B GPCRs with peptide ligands): GCGR, GIPR, GLP2R, SCTR, VIPR1, VIPR2, ADCYAP1R1, GHRHR, PTH1R, PTH2R. The intervention is probably a peptide agonist of the glucagon/incretin receptor family. The graph gives it a predicted interaction with GCGR and GIPR, and the other receptors are family members. I do not assume that every family member is activated.
+- GCGR is treated as the likely target, with agonism assumed.
+- GIPR is likely, with agonism assumed.
+- The other receptors are uncertain, so anything that depends on them is low confidence.
+
+Unlikely perturbed:
+- 14-3-3 proteins (YWHAZ, YWHAQ, YWHAB, YWHAH, YWHAG, SFN, YWHAE): intracellular, abundant, chaperone-like.
+- Histones (H3 family), BRD2, BRD3, BRD4, CBX3, TAF9, TAF9B, RNF2: nuclear.
+- SEC13, SEC16A, SEC23A, SEC23B: ER/COPII.
+- CAPZ subunits: cytoskeletal.
+- NCK1, NCK2, CRK, GRB2, SH3KBP1: cytosolic adaptors.
+- KIFC3, CARD9: intracellular.
+- TMEM255A and TMEM255B: no function or precedent.
+- C8G, C4BPB, PSG8: secreted but with no precedent; likely artefacts.
+- FPR2: cell-surface, but a formyl-peptide receptor with no precedent here; unlikely.
+No adverse events are predicted from these.
+
+Step 2 and 4: Records
+
+AE: Nausea
+- Protein: GCGR, GIPR, with GLP2R uncertain.
+- Plausibility: likely perturbed for GCGR and GIPR (cell-surface, peptide-agonist precedent).
+- Relationship type: pharmacological_support and physiological_process_effect.
+- Direction: agonism.
+- Mechanism: incretin-family receptor agonism acts on the brainstem and slows gastric emptying, which produces nausea. Vomiting and decreased appetite follow from the same central and gastric action.
+- KG path: e1 > e8 (GCGR), and e1 > e12 (GIPR), with no further edge to the event.
+- Inferred hops: GCGR/GIPR -> gastric emptying/area postrema -> nausea.
+- Evidence: mechanistic inference from established physiology.
+- Frequency: estimated about 20%, with no quantitative reference in the graph.
+- Severity: mild/moderate.
+- Confidence: medium, because the frequency is an estimate.
+
+AE: Vomiting
+- Proteins, plausibility, direction and mechanism: as for nausea; vomiting is the more intense manifestation of the same central and gastric action.
+- KG path: e1 > e8.
+- Inferred hops: GCGR/GIPR -> area postrema -> vomiting.
+- Frequency: estimated about 8%.
+- Severity: mild/moderate.
+- Confidence: medium.
+
+AE: Decreased appetite
+- Proteins: GIPR and GCGR, via central satiety signalling. Plausibility and direction as above.
+- KG path: e1 > e12.
+- Inferred hops: GIPR/GCGR -> hypothalamic satiety -> decreased appetite.
+- Frequency: estimated about 10%.
+- Severity: mild/moderate.
+- Confidence: medium.
+
+AE: Diarrhoea
+- Proteins: GIPR and GCGR, via gut motility. Plausibility and direction as above.
+- KG path: e1 > e12.
+- Inferred hops: GIPR/GCGR -> altered gut motility -> diarrhoea.
+- Frequency: estimated about 10%.
+- Severity: mild/moderate.
+- Confidence: medium.
+
+AE: Medullary thyroid cancer
+- Protein: GIPR. Plausibility: likely perturbed.
+- Relationship type: pharmacological_support.
+- Direction: agonism.
+- Evidence: e278 and e279 report GIPR expression in medullary thyroid cancer and GIPR-stimulated calcitonin secretion. e1724 reports a tirzepatide signal based on only 3 events. The animal calcitonin evidence is not relied on.
+- Association strength: weak. Kept only because the outcome is severe.
+- Frequency: estimated about 0.1%.
+- Severity: severe.
+- Confidence: low.
+
+Step 3: Cross-protein analysis
+- GCGR and GIPR converge on nausea, vomiting, decreased appetite and diarrhoea.
+- No offsetting effects between proteins are identified.
+
+Step 6: Severity distribution
+Event frequencies (nausea 20%, vomiting 8%, decreased appetite 10%, diarrhoea 10%, medullary thyroid cancer 0.1%) are overwhelmingly mild/moderate. The distribution is 97% mild/moderate, 3% severe, 0% fatal.

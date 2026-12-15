@@ -1,0 +1,5787 @@
+{
+  "peptide": "Cotadutide",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "kg_multihop_5",
+  "created": "2026-11-27T16:45:06+00:00",
+  "kg": {
+    "built_at": "2026-11-27T16:43:50+00:00",
+    "nodes": 14085,
+    "edges": 30320
+  },
+  "settings": {
+    "max_proteins": 50,
+    "max_hops": 2,
+    "max_paths": 150,
+    "per_protein": 12,
+    "outcome_share": 0.6,
+    "include_membership": false,
+    "max_tool_calls": 20,
+    "min_tool_calls": 6,
+    "prefer_accessible": true,
+    "proteins_reachable": 50,
+    "intended_targets": [],
+    "intended_action": null,
+    "peptide_blinded": true
+  },
+  "usage": {
+    "input_tokens": 382760,
+    "output_tokens": 11475,
+    "requests": 8,
+    "tool_choice_refused": true,
+    "tool_nudges": 1
+  },
+  "error": "",
+  "record_error": "",
+  "predictions": [
+    {
+      "ae": "Diarrhoea",
+      "frequency_pct": 12.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Decreased appetite",
+      "frequency_pct": 10.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Abdominal pain",
+      "frequency_pct": 8.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Headache",
+      "frequency_pct": 8.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Dizziness",
+      "frequency_pct": 7.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Abdominal distension",
+      "frequency_pct": 6.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Blood glucose increased",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Weight decreased",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Hypoglycaemia",
+      "frequency_pct": 5.0,
+      "severity": "severe"
+    },
+    {
+      "ae": "Arthralgia",
+      "frequency_pct": 4.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Back pain",
+      "frequency_pct": 4.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Dyspnoea",
+      "frequency_pct": 3.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Hypotension",
+      "frequency_pct": 3.0,
+      "severity": "mild/moderate"
+    },
+    {
+      "ae": "Anaphylactic reaction",
+      "frequency_pct": 1.0,
+      "severity": "severe"
+    },
+    {
+      "ae": "Medullary thyroid cancer",
+      "frequency_pct": 0.5,
+      "severity": "severe"
+    },
+    {
+      "ae": "Drug-induced agranulocytosis",
+      "frequency_pct": 0.3,
+      "severity": "severe"
+    }
+  ],
+  "overall_severity": "86% mild/moderate, 14% severe, 0% fatal",
+  "records": [
+    {
+      "ae": "Diarrhoea",
+      "frequency_pct": 12.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "CALCR",
+        "GLP2R",
+        "GIPR",
+        "GHRHR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support",
+        "convergent_multi_protein_effect"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13120",
+          "e13132"
+        ],
+        [
+          "e100",
+          "e13149",
+          "e13157"
+        ],
+        [
+          "e13",
+          "e11043",
+          "e11051"
+        ],
+        [
+          "e12",
+          "e13533",
+          "e13541"
+        ],
+        [
+          "e22",
+          "e13732",
+          "e13743"
+        ]
+      ],
+      "inferred_hops": [
+        "cAMP signalling -> altered gut secretion and motility -> diarrhoea"
+      ],
+      "mechanism": "Class B GPCR agonism alters intestinal secretion and motility.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:diarrhoea",
+            "type": "adverse_event",
+            "name": "Diarrhoea",
+            "degree": 89,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "chembl:CHEMBL3989767",
+            "type": "drug",
+            "name": "CALCITONIN SALMON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:O95838",
+            "type": "protein",
+            "name": "Glucagon-like peptide 2 receptor",
+            "degree": 33,
+            "gene": "GLP2R",
+            "accession": "O95838"
+          },
+          {
+            "node_id": "chembl:CHEMBL2104987",
+            "type": "drug",
+            "name": "TEDUGLUTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 37,
+            "gene": "GIPR",
+            "accession": "P48546"
+          },
+          {
+            "node_id": "chembl:CHEMBL4297839",
+            "type": "drug",
+            "name": "TIRZEPATIDE",
+            "degree": 28,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          },
+          {
+            "node_id": "uniprot:Q02643",
+            "type": "protein",
+            "name": "Growth hormone-releasing hormone receptor",
+            "degree": 12,
+            "gene": "GHRHR",
+            "accession": "Q02643"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201490",
+            "type": "drug",
+            "name": "SERMORELIN ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13132",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:diarrhoea",
+            "target_name": "Diarrhoea",
+            "origin": "faers",
+            "percent": "6.79%",
+            "reports": "11 of 162 reports"
+          },
+          {
+            "edge_id": "e13149",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13157",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:diarrhoea",
+            "target_name": "Diarrhoea",
+            "origin": "faers",
+            "percent": "4.56%",
+            "reports": "164 of 3595 reports"
+          },
+          {
+            "edge_id": "e13",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "shortlist",
+            "rank": 13.0,
+            "score": 28.3718
+          },
+          {
+            "edge_id": "e11043",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e11051",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:diarrhoea",
+            "target_name": "Diarrhoea",
+            "origin": "faers",
+            "percent": "7.89%",
+            "reports": "1061 of 13441 reports"
+          },
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          },
+          {
+            "edge_id": "e13533",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13541",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:diarrhoea",
+            "target_name": "Diarrhoea",
+            "origin": "faers",
+            "percent": "6.25%",
+            "reports": "11332 of 181264 reports"
+          },
+          {
+            "edge_id": "e22",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "shortlist",
+            "rank": 22.0,
+            "score": 22.0068
+          },
+          {
+            "edge_id": "e13732",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13743",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:diarrhoea",
+            "target_name": "Diarrhoea",
+            "origin": "faers",
+            "percent": "5.88%",
+            "reports": "2 of 34 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Decreased appetite",
+      "frequency_pct": 10.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "CALCR",
+        "GIPR",
+        "GLP2R",
+        "GHRHR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support",
+        "convergent_multi_protein_effect"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13120",
+          "e13130"
+        ],
+        [
+          "e12",
+          "e13533",
+          "e13540"
+        ],
+        [
+          "e13",
+          "e11043",
+          "e11048"
+        ],
+        [
+          "e22",
+          "e13732",
+          "e13742"
+        ]
+      ],
+      "inferred_hops": [
+        "receptor agonism -> satiety signalling -> decreased appetite"
+      ],
+      "mechanism": "Agonism enhances satiety signalling.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:decreasedappetite",
+            "type": "adverse_event",
+            "name": "Decreased appetite",
+            "degree": 47,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 37,
+            "gene": "GIPR",
+            "accession": "P48546"
+          },
+          {
+            "node_id": "chembl:CHEMBL4297839",
+            "type": "drug",
+            "name": "TIRZEPATIDE",
+            "degree": 28,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          },
+          {
+            "node_id": "uniprot:O95838",
+            "type": "protein",
+            "name": "Glucagon-like peptide 2 receptor",
+            "degree": 33,
+            "gene": "GLP2R",
+            "accession": "O95838"
+          },
+          {
+            "node_id": "chembl:CHEMBL2104987",
+            "type": "drug",
+            "name": "TEDUGLUTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q02643",
+            "type": "protein",
+            "name": "Growth hormone-releasing hormone receptor",
+            "degree": 12,
+            "gene": "GHRHR",
+            "accession": "Q02643"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201490",
+            "type": "drug",
+            "name": "SERMORELIN ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13130",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:decreasedappetite",
+            "target_name": "Decreased appetite",
+            "origin": "faers",
+            "percent": "3.09%",
+            "reports": "5 of 162 reports"
+          },
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          },
+          {
+            "edge_id": "e13533",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13540",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:decreasedappetite",
+            "target_name": "Decreased appetite",
+            "origin": "faers",
+            "percent": "1.92%",
+            "reports": "3473 of 181264 reports"
+          },
+          {
+            "edge_id": "e13",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "shortlist",
+            "rank": 13.0,
+            "score": 28.3718
+          },
+          {
+            "edge_id": "e11043",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e11048",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:decreasedappetite",
+            "target_name": "Decreased appetite",
+            "origin": "faers",
+            "percent": "3.95%",
+            "reports": "531 of 13441 reports"
+          },
+          {
+            "edge_id": "e22",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "shortlist",
+            "rank": 22.0,
+            "score": 22.0068
+          },
+          {
+            "edge_id": "e13732",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13742",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:decreasedappetite",
+            "target_name": "Decreased appetite",
+            "origin": "faers",
+            "percent": "5.88%",
+            "reports": "2 of 34 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Abdominal pain",
+      "frequency_pct": 8.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "CALCR",
+        "GLP2R",
+        "GHRHR",
+        "GIPR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support",
+        "convergent_multi_protein_effect"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13149",
+          "e13150"
+        ],
+        [
+          "e13",
+          "e11043",
+          "e11046"
+        ],
+        [
+          "e22",
+          "e13732",
+          "e13734"
+        ],
+        [
+          "e12",
+          "e13533",
+          "e13535"
+        ]
+      ],
+      "inferred_hops": [
+        "altered motility -> abdominal pain"
+      ],
+      "mechanism": "Altered motility and intestinal trophic effects cause pain.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL3989767",
+            "type": "drug",
+            "name": "CALCITONIN SALMON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:abdominalpain",
+            "type": "adverse_event",
+            "name": "Abdominal pain",
+            "degree": 40,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:O95838",
+            "type": "protein",
+            "name": "Glucagon-like peptide 2 receptor",
+            "degree": 33,
+            "gene": "GLP2R",
+            "accession": "O95838"
+          },
+          {
+            "node_id": "chembl:CHEMBL2104987",
+            "type": "drug",
+            "name": "TEDUGLUTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q02643",
+            "type": "protein",
+            "name": "Growth hormone-releasing hormone receptor",
+            "degree": 12,
+            "gene": "GHRHR",
+            "accession": "Q02643"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201490",
+            "type": "drug",
+            "name": "SERMORELIN ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:abdominalpainupper",
+            "type": "adverse_event",
+            "name": "Abdominal pain upper",
+            "degree": 20,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 37,
+            "gene": "GIPR",
+            "accession": "P48546"
+          },
+          {
+            "node_id": "chembl:CHEMBL4297839",
+            "type": "drug",
+            "name": "TIRZEPATIDE",
+            "degree": 28,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13149",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13150",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominalpain",
+            "target_name": "Abdominal pain",
+            "origin": "faers",
+            "percent": "2.61%",
+            "reports": "94 of 3595 reports"
+          },
+          {
+            "edge_id": "e13",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "shortlist",
+            "rank": 13.0,
+            "score": 28.3718
+          },
+          {
+            "edge_id": "e11043",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e11046",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominalpain",
+            "target_name": "Abdominal pain",
+            "origin": "faers",
+            "percent": "7.98%",
+            "reports": "1072 of 13441 reports"
+          },
+          {
+            "edge_id": "e22",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "shortlist",
+            "rank": 22.0,
+            "score": 22.0068
+          },
+          {
+            "edge_id": "e13732",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13734",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominalpainupper",
+            "target_name": "Abdominal pain upper",
+            "origin": "faers",
+            "percent": "2.94%",
+            "reports": "1 of 34 reports"
+          },
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          },
+          {
+            "edge_id": "e13533",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13535",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominalpainupper",
+            "target_name": "Abdominal pain upper",
+            "origin": "faers",
+            "percent": "2.32%",
+            "reports": "4212 of 181264 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Headache",
+      "frequency_pct": 8.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GCGR",
+        "CALCR",
+        "GIPR",
+        "PTH1R"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support",
+        "convergent_multi_protein_effect"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e13584",
+          "e13595"
+        ],
+        [
+          "e100",
+          "e13120",
+          "e13138"
+        ],
+        [
+          "e12",
+          "e13533",
+          "e13547"
+        ],
+        [
+          "e50",
+          "e13784",
+          "e13797"
+        ]
+      ],
+      "inferred_hops": [
+        "cAMP signalling -> vasodilation -> headache"
+      ],
+      "mechanism": "cAMP-mediated vasodilation.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 50,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "chembl:CHEMBL5314341",
+            "type": "drug",
+            "name": "GLUCAGON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:headache",
+            "type": "adverse_event",
+            "name": "Headache",
+            "degree": 107,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 37,
+            "gene": "GIPR",
+            "accession": "P48546"
+          },
+          {
+            "node_id": "chembl:CHEMBL4297839",
+            "type": "drug",
+            "name": "TIRZEPATIDE",
+            "degree": 28,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          },
+          {
+            "node_id": "uniprot:Q03431",
+            "type": "protein",
+            "name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+            "degree": 43,
+            "gene": "PTH1R",
+            "accession": "Q03431"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201549",
+            "type": "drug",
+            "name": "TERIPARATIDE ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e13584",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13595",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:headache",
+            "target_name": "Headache",
+            "origin": "faers",
+            "percent": "4.5%",
+            "reports": "211 of 4685 reports"
+          },
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13138",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:headache",
+            "target_name": "Headache",
+            "origin": "faers",
+            "percent": "3.7%",
+            "reports": "6 of 162 reports"
+          },
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          },
+          {
+            "edge_id": "e13533",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13547",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:headache",
+            "target_name": "Headache",
+            "origin": "faers",
+            "percent": "2.21%",
+            "reports": "4009 of 181264 reports"
+          },
+          {
+            "edge_id": "e50",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "shortlist",
+            "rank": 50.0,
+            "score": 14.3727
+          },
+          {
+            "edge_id": "e13784",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13797",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:headache",
+            "target_name": "Headache",
+            "origin": "faers",
+            "percent": "5.44%",
+            "reports": "397 of 7297 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Dizziness",
+      "frequency_pct": 7.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "CALCR",
+        "GIPR",
+        "PTH1R"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support",
+        "convergent_multi_protein_effect"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13120",
+          "e13133"
+        ],
+        [
+          "e12",
+          "e13533",
+          "e13542"
+        ],
+        [
+          "e50",
+          "e13784",
+          "e13792"
+        ]
+      ],
+      "inferred_hops": [
+        "vasodilation and reduced blood pressure -> dizziness"
+      ],
+      "mechanism": "Reduced vascular tone.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:dizziness",
+            "type": "adverse_event",
+            "name": "Dizziness",
+            "degree": 89,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 37,
+            "gene": "GIPR",
+            "accession": "P48546"
+          },
+          {
+            "node_id": "chembl:CHEMBL4297839",
+            "type": "drug",
+            "name": "TIRZEPATIDE",
+            "degree": 28,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          },
+          {
+            "node_id": "uniprot:Q03431",
+            "type": "protein",
+            "name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+            "degree": 43,
+            "gene": "PTH1R",
+            "accession": "Q03431"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201549",
+            "type": "drug",
+            "name": "TERIPARATIDE ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13133",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dizziness",
+            "target_name": "Dizziness",
+            "origin": "faers",
+            "percent": "5.56%",
+            "reports": "9 of 162 reports"
+          },
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          },
+          {
+            "edge_id": "e13533",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13542",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dizziness",
+            "target_name": "Dizziness",
+            "origin": "faers",
+            "percent": "1.99%",
+            "reports": "3606 of 181264 reports"
+          },
+          {
+            "edge_id": "e50",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "shortlist",
+            "rank": 50.0,
+            "score": 14.3727
+          },
+          {
+            "edge_id": "e13784",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13792",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dizziness",
+            "target_name": "Dizziness",
+            "origin": "faers",
+            "percent": "7.24%",
+            "reports": "528 of 7297 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Abdominal distension",
+      "frequency_pct": 6.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GLP2R",
+        "GHRHR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e13",
+          "e11043",
+          "e11044"
+        ],
+        [
+          "e22",
+          "e13732",
+          "e13733"
+        ]
+      ],
+      "inferred_hops": [
+        "altered motility -> distension"
+      ],
+      "mechanism": "Altered gut transit causes gas and distension.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:O95838",
+            "type": "protein",
+            "name": "Glucagon-like peptide 2 receptor",
+            "degree": 33,
+            "gene": "GLP2R",
+            "accession": "O95838"
+          },
+          {
+            "node_id": "chembl:CHEMBL2104987",
+            "type": "drug",
+            "name": "TEDUGLUTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:abdominaldistension",
+            "type": "adverse_event",
+            "name": "Abdominal distension",
+            "degree": 9,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q02643",
+            "type": "protein",
+            "name": "Growth hormone-releasing hormone receptor",
+            "degree": 12,
+            "gene": "GHRHR",
+            "accession": "Q02643"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201490",
+            "type": "drug",
+            "name": "SERMORELIN ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e13",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "shortlist",
+            "rank": 13.0,
+            "score": 28.3718
+          },
+          {
+            "edge_id": "e11043",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:O95838",
+            "target_name": "GLP2R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e11044",
+            "source": "chembl:CHEMBL2104987",
+            "source_name": "TEDUGLUTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominaldistension",
+            "target_name": "Abdominal distension",
+            "origin": "faers",
+            "percent": "5.4%",
+            "reports": "726 of 13441 reports"
+          },
+          {
+            "edge_id": "e22",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "shortlist",
+            "rank": 22.0,
+            "score": 22.0068
+          },
+          {
+            "edge_id": "e13732",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13733",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:abdominaldistension",
+            "target_name": "Abdominal distension",
+            "origin": "faers",
+            "percent": "2.94%",
+            "reports": "1 of 34 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Blood glucose increased",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "GCGR",
+        "CALCR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "direct_target_effect",
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e13584",
+          "e13589"
+        ],
+        [
+          "e100",
+          "e13120",
+          "e13126"
+        ]
+      ],
+      "inferred_hops": [
+        "hepatic glycogenolysis -> hyperglycaemia"
+      ],
+      "mechanism": "GCGR agonism raises hepatic glucose output.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 50,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "chembl:CHEMBL5314341",
+            "type": "drug",
+            "name": "GLUCAGON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:bloodglucoseincreased",
+            "type": "adverse_event",
+            "name": "Blood glucose increased",
+            "degree": 12,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e13584",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13589",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:bloodglucoseincreased",
+            "target_name": "Blood glucose increased",
+            "origin": "faers",
+            "percent": "4.76%",
+            "reports": "223 of 4685 reports"
+          },
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13126",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:bloodglucoseincreased",
+            "target_name": "Blood glucose increased",
+            "origin": "faers",
+            "percent": "18.5%",
+            "reports": "30 of 162 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Weight decreased",
+      "frequency_pct": 5.0,
+      "severity": "mild/moderate",
+      "confidence": "medium",
+      "proteins": [
+        "CALCR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13120",
+          "e13144"
+        ],
+        [
+          "e100",
+          "e13149",
+          "e13174"
+        ]
+      ],
+      "inferred_hops": [
+        "reduced intake -> weight loss"
+      ],
+      "mechanism": "Satiety signalling reduces food intake.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:weightdecreased",
+            "type": "adverse_event",
+            "name": "Weight decreased",
+            "degree": 27,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "chembl:CHEMBL3989767",
+            "type": "drug",
+            "name": "CALCITONIN SALMON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13144",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:weightdecreased",
+            "target_name": "Weight decreased",
+            "origin": "faers",
+            "percent": "6.17%",
+            "reports": "10 of 162 reports"
+          },
+          {
+            "edge_id": "e13149",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13174",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:weightdecreased",
+            "target_name": "Weight decreased",
+            "origin": "faers",
+            "percent": "3.2%",
+            "reports": "115 of 3595 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Hypoglycaemia",
+      "frequency_pct": 5.0,
+      "severity": "severe",
+      "confidence": "low",
+      "proteins": [
+        "GCGR",
+        "CALCR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e13584",
+          "e13596"
+        ],
+        [
+          "e100",
+          "e13120",
+          "e13125"
+        ]
+      ],
+      "inferred_hops": [
+        "altered insulin/glucagon balance -> hypoglycaemia"
+      ],
+      "mechanism": "Peptide modulation of the insulin/glucagon balance.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 50,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "chembl:CHEMBL5314341",
+            "type": "drug",
+            "name": "GLUCAGON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:hypoglycaemia",
+            "type": "adverse_event",
+            "name": "Hypoglycaemia",
+            "degree": 24,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:bloodglucosedecreased",
+            "type": "adverse_event",
+            "name": "Blood glucose decreased",
+            "degree": 5,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e13584",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13596",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:hypoglycaemia",
+            "target_name": "Hypoglycaemia",
+            "origin": "faers",
+            "percent": "6.15%",
+            "reports": "288 of 4685 reports"
+          },
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13125",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:bloodglucosedecreased",
+            "target_name": "Blood glucose decreased",
+            "origin": "faers",
+            "percent": "6.79%",
+            "reports": "11 of 162 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Arthralgia",
+      "frequency_pct": 4.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "CALCR",
+        "PTH1R",
+        "GHRHR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13120",
+          "e13123"
+        ],
+        [
+          "e100",
+          "e13149",
+          "e13153"
+        ],
+        [
+          "e50",
+          "e13784",
+          "e13785"
+        ],
+        [
+          "e22",
+          "e13732",
+          "e13737"
+        ]
+      ],
+      "inferred_hops": [
+        "unclear mechanism -> arthralgia"
+      ],
+      "mechanism": "Unexplained; reported for agents at these proteins.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:arthralgia",
+            "type": "adverse_event",
+            "name": "Arthralgia",
+            "degree": 62,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "chembl:CHEMBL3989767",
+            "type": "drug",
+            "name": "CALCITONIN SALMON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q03431",
+            "type": "protein",
+            "name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+            "degree": 43,
+            "gene": "PTH1R",
+            "accession": "Q03431"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201549",
+            "type": "drug",
+            "name": "TERIPARATIDE ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q02643",
+            "type": "protein",
+            "name": "Growth hormone-releasing hormone receptor",
+            "degree": 12,
+            "gene": "GHRHR",
+            "accession": "Q02643"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201490",
+            "type": "drug",
+            "name": "SERMORELIN ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13123",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:arthralgia",
+            "target_name": "Arthralgia",
+            "origin": "faers",
+            "percent": "3.7%",
+            "reports": "6 of 162 reports"
+          },
+          {
+            "edge_id": "e13149",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13153",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:arthralgia",
+            "target_name": "Arthralgia",
+            "origin": "faers",
+            "percent": "5.81%",
+            "reports": "209 of 3595 reports"
+          },
+          {
+            "edge_id": "e50",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "shortlist",
+            "rank": 50.0,
+            "score": 14.3727
+          },
+          {
+            "edge_id": "e13784",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13785",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:arthralgia",
+            "target_name": "Arthralgia",
+            "origin": "faers",
+            "percent": "6.4%",
+            "reports": "467 of 7297 reports"
+          },
+          {
+            "edge_id": "e22",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "shortlist",
+            "rank": 22.0,
+            "score": 22.0068
+          },
+          {
+            "edge_id": "e13732",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13737",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:arthralgia",
+            "target_name": "Arthralgia",
+            "origin": "faers",
+            "percent": "2.94%",
+            "reports": "1 of 34 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Back pain",
+      "frequency_pct": 4.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "CALCR",
+        "PTH1R"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e100",
+          "e13120",
+          "e13124"
+        ],
+        [
+          "e100",
+          "e13149",
+          "e13155"
+        ],
+        [
+          "e50",
+          "e13784",
+          "e13787"
+        ]
+      ],
+      "inferred_hops": [
+        "unclear mechanism -> back pain"
+      ],
+      "mechanism": "Unexplained; reported for agents at these proteins.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:backpain",
+            "type": "adverse_event",
+            "name": "Back pain",
+            "degree": 23,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "chembl:CHEMBL3989767",
+            "type": "drug",
+            "name": "CALCITONIN SALMON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q03431",
+            "type": "protein",
+            "name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+            "degree": 43,
+            "gene": "PTH1R",
+            "accession": "Q03431"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201549",
+            "type": "drug",
+            "name": "TERIPARATIDE ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13124",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:backpain",
+            "target_name": "Back pain",
+            "origin": "faers",
+            "percent": "3.7%",
+            "reports": "6 of 162 reports"
+          },
+          {
+            "edge_id": "e13149",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13155",
+            "source": "chembl:CHEMBL3989767",
+            "source_name": "CALCITONIN SALMON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:backpain",
+            "target_name": "Back pain",
+            "origin": "faers",
+            "percent": "5.26%",
+            "reports": "189 of 3595 reports"
+          },
+          {
+            "edge_id": "e50",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "shortlist",
+            "rank": 50.0,
+            "score": 14.3727
+          },
+          {
+            "edge_id": "e13784",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13787",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:backpain",
+            "target_name": "Back pain",
+            "origin": "faers",
+            "percent": "6.58%",
+            "reports": "480 of 7297 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Dyspnoea",
+      "frequency_pct": 3.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "GCGR",
+        "CALCR",
+        "PTH1R"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e13584",
+          "e13593"
+        ],
+        [
+          "e100",
+          "e13120",
+          "e13135"
+        ],
+        [
+          "e50",
+          "e13784",
+          "e13793"
+        ]
+      ],
+      "inferred_hops": [
+        "unclear mechanism -> dyspnoea"
+      ],
+      "mechanism": "Unexplained; reported for agents at these proteins.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 50,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "chembl:CHEMBL5314341",
+            "type": "drug",
+            "name": "GLUCAGON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:dyspnoea",
+            "type": "adverse_event",
+            "name": "Dyspnoea",
+            "degree": 66,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL2103758",
+            "type": "drug",
+            "name": "PRAMLINTIDE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:Q03431",
+            "type": "protein",
+            "name": "Parathyroid hormone/parathyroid hormone-related peptide receptor",
+            "degree": 43,
+            "gene": "PTH1R",
+            "accession": "Q03431"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201549",
+            "type": "drug",
+            "name": "TERIPARATIDE ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e13584",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13593",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dyspnoea",
+            "target_name": "Dyspnoea",
+            "origin": "faers",
+            "percent": "8.71%",
+            "reports": "408 of 4685 reports"
+          },
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13120",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13135",
+            "source": "chembl:CHEMBL2103758",
+            "source_name": "PRAMLINTIDE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dyspnoea",
+            "target_name": "Dyspnoea",
+            "origin": "faers",
+            "percent": "8.02%",
+            "reports": "13 of 162 reports"
+          },
+          {
+            "edge_id": "e50",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "shortlist",
+            "rank": 50.0,
+            "score": 14.3727
+          },
+          {
+            "edge_id": "e13784",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q03431",
+            "target_name": "PTH1R",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13793",
+            "source": "chembl:CHEMBL1201549",
+            "source_name": "TERIPARATIDE ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:dyspnoea",
+            "target_name": "Dyspnoea",
+            "origin": "faers",
+            "percent": "3.28%",
+            "reports": "239 of 7297 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Hypotension",
+      "frequency_pct": 3.0,
+      "severity": "mild/moderate",
+      "confidence": "low",
+      "proteins": [
+        "GCGR",
+        "VIPR1",
+        "VIPR2"
+      ],
+      "perturbation_plausibility": "uncertain",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e8",
+          "e13584",
+          "e13597"
+        ]
+      ],
+      "inferred_hops": [
+        "VIP receptor cAMP vasodilation -> hypotension"
+      ],
+      "mechanism": "Vasodilation via cAMP.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P47871",
+            "type": "protein",
+            "name": "Glucagon receptor",
+            "degree": 50,
+            "gene": "GCGR",
+            "accession": "P47871"
+          },
+          {
+            "node_id": "chembl:CHEMBL5314341",
+            "type": "drug",
+            "name": "GLUCAGON",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:hypotension",
+            "type": "adverse_event",
+            "name": "Hypotension",
+            "degree": 47,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e8",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "shortlist",
+            "rank": 8.0,
+            "score": 34.2717
+          },
+          {
+            "edge_id": "e13584",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "agonist_of",
+            "target": "uniprot:P47871",
+            "target_name": "GCGR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13597",
+            "source": "chembl:CHEMBL5314341",
+            "source_name": "GLUCAGON",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:hypotension",
+            "target_name": "Hypotension",
+            "origin": "faers",
+            "percent": "6.92%",
+            "reports": "324 of 4685 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Anaphylactic reaction",
+      "frequency_pct": 1.0,
+      "severity": "severe",
+      "confidence": "low",
+      "proteins": [
+        "GHRHR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e22",
+          "e13732",
+          "e13735"
+        ]
+      ],
+      "inferred_hops": [
+        "peptide immunogenicity -> anaphylaxis"
+      ],
+      "mechanism": "Peptide hypersensitivity.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:Q02643",
+            "type": "protein",
+            "name": "Growth hormone-releasing hormone receptor",
+            "degree": 12,
+            "gene": "GHRHR",
+            "accession": "Q02643"
+          },
+          {
+            "node_id": "chembl:CHEMBL1201490",
+            "type": "drug",
+            "name": "SERMORELIN ACETATE",
+            "degree": 26,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "adverse_event:anaphylacticreaction",
+            "type": "adverse_event",
+            "name": "Anaphylactic reaction",
+            "degree": 20,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e22",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "shortlist",
+            "rank": 22.0,
+            "score": 22.0068
+          },
+          {
+            "edge_id": "e13732",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "agonist_of",
+            "target": "uniprot:Q02643",
+            "target_name": "GHRHR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13735",
+            "source": "chembl:CHEMBL1201490",
+            "source_name": "SERMORELIN ACETATE",
+            "predicate": "reported_adverse_event",
+            "target": "adverse_event:anaphylacticreaction",
+            "target_name": "Anaphylactic reaction",
+            "origin": "faers",
+            "percent": "8.82%",
+            "reports": "3 of 34 reports"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Medullary thyroid cancer",
+      "frequency_pct": 0.5,
+      "severity": "severe",
+      "confidence": "low",
+      "proteins": [
+        "GIPR",
+        "CALCR"
+      ],
+      "perturbation_plausibility": "likely",
+      "relationship_types": [
+        "pharmacological_support"
+      ],
+      "kg_paths": [
+        [
+          "e12",
+          "e13533",
+          "e13534"
+        ],
+        [
+          "e100",
+          "e13175",
+          "e13176"
+        ]
+      ],
+      "inferred_hops": [
+        "chronic C-cell stimulation -> tumour"
+      ],
+      "mechanism": "Chronic stimulation of thyroid C cells.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P48546",
+            "type": "protein",
+            "name": "Gastric inhibitory polypeptide receptor",
+            "degree": 37,
+            "gene": "GIPR",
+            "accession": "P48546"
+          },
+          {
+            "node_id": "chembl:CHEMBL4297839",
+            "type": "drug",
+            "name": "TIRZEPATIDE",
+            "degree": 28,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          },
+          {
+            "node_id": "adverse_event:carcinogenicity",
+            "type": "adverse_event",
+            "name": "carcinogenicity",
+            "degree": 21,
+            "protein_degree": 0.0,
+            "specificity": 1.0
+          },
+          {
+            "node_id": "uniprot:P30988",
+            "type": "protein",
+            "name": "Calcitonin receptor",
+            "degree": 38,
+            "gene": "CALCR",
+            "accession": "P30988"
+          },
+          {
+            "node_id": "chembl:CHEMBL4594242",
+            "type": "drug",
+            "name": "CALCITONIN",
+            "degree": 27,
+            "protein_degree": 1.0,
+            "specificity": 1.0
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e12",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "shortlist",
+            "rank": 12.0,
+            "score": 30.3137
+          },
+          {
+            "edge_id": "e13533",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "agonist_of",
+            "target": "uniprot:P48546",
+            "target_name": "GIPR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13534",
+            "source": "chembl:CHEMBL4297839",
+            "source_name": "TIRZEPATIDE",
+            "predicate": "black_box_warning_for",
+            "target": "adverse_event:carcinogenicity",
+            "target_name": "carcinogenicity",
+            "origin": "chembl",
+            "warning_type": "Black Box Warning"
+          },
+          {
+            "edge_id": "e100",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "shortlist",
+            "rank": 100.0,
+            "score": 10.7913
+          },
+          {
+            "edge_id": "e13175",
+            "source": "chembl:CHEMBL4594242",
+            "source_name": "CALCITONIN",
+            "predicate": "agonist_of",
+            "target": "uniprot:P30988",
+            "target_name": "CALCR",
+            "origin": "chembl",
+            "action_type": "AGONIST",
+            "max_phase": "4"
+          },
+          {
+            "edge_id": "e13176",
+            "source": "chembl:CHEMBL4594242",
+            "source_name": "CALCITONIN",
+            "predicate": "withdrawn_for",
+            "target": "adverse_event:carcinogenicity",
+            "target_name": "carcinogenicity",
+            "origin": "chembl",
+            "warning_type": "Withdrawn",
+            "evidence": "Increased risk of malignancy"
+          }
+        ]
+      }
+    },
+    {
+      "ae": "Drug-induced agranulocytosis",
+      "frequency_pct": 0.3,
+      "severity": "severe",
+      "confidence": "low",
+      "proteins": [
+        "FPR1"
+      ],
+      "perturbation_plausibility": "uncertain",
+      "relationship_types": [
+        "pathway_effect"
+      ],
+      "kg_paths": [
+        [
+          "e75",
+          "e1406",
+          "e18223"
+        ]
+      ],
+      "inferred_hops": [
+        "FPR1 modulation -> neutrophil depletion"
+      ],
+      "mechanism": "Association only, via neutrophil expression of FPR1.",
+      "unknown_edges": [],
+      "kg_supported": true,
+      "context": {
+        "nodes": [
+          {
+            "node_id": "peptide:Cotadutide",
+            "type": "peptide",
+            "name": "Cotadutide",
+            "degree": 500
+          },
+          {
+            "node_id": "uniprot:P21462",
+            "type": "protein",
+            "name": "N-formyl peptide receptor 1",
+            "degree": 36,
+            "gene": "FPR1",
+            "accession": "P21462"
+          },
+          {
+            "node_id": "cell_type:neutrophil",
+            "type": "cell_type",
+            "name": "neutrophils",
+            "degree": 5,
+            "protein_degree": 4.0,
+            "specificity": 0.4307
+          },
+          {
+            "node_id": "adverse_event:druginducedagranulocytosis",
+            "type": "adverse_event",
+            "name": "drug-induced agranulocytosis",
+            "degree": 3,
+            "protein_degree": 2.0,
+            "specificity": 0.6309
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e75",
+            "source": "peptide:Cotadutide",
+            "source_name": "Cotadutide",
+            "predicate": "predicted_interaction",
+            "target": "uniprot:P21462",
+            "target_name": "FPR1",
+            "origin": "shortlist",
+            "rank": 75.0,
+            "score": 12.636
+          },
+          {
+            "edge_id": "e1406",
+            "source": "uniprot:P21462",
+            "source_name": "FPR1",
+            "predicate": "expressed_in",
+            "target": "cell_type:neutrophil",
+            "target_name": "neutrophils",
+            "origin": "literature",
+            "species": "human",
+            "document": "The role of water in activation mechanism of human N-formyl peptide receptor 1 (FPR1) based on molecular dynamics simulations.",
+            "doc_id": "medcpt:23189124:ba34dbfaf1",
+            "pmid": "23189124",
+            "evidence": "Cloning and expression analysis of a novel G-protein-coupled receptor selectively expressed on granulocytes"
+          },
+          {
+            "edge_id": "e18223",
+            "source": "adverse_event:druginducedagranulocytosis",
+            "source_name": "drug-induced agranulocytosis",
+            "predicate": "causes",
+            "target": "cell_type:neutrophil",
+            "target_name": "neutrophils",
+            "origin": "literature",
+            "species": "unknown",
+            "document": "Role of systems pharmacology in understanding drug adverse events.",
+            "doc_id": "medcpt:20803507:20fcb4ca74",
+            "pmid": "20803507",
+            "evidence": "drugs are converted to highly reactive ions that can react with other cellular compounds in neutrophils, deplete the cell of ATP, and thereby lead to cell death"
+          }
+        ]
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "kg_paths",
+      "args": {
+        "node_id": "uniprot:P47871",
+        "end_type": "adverse_event",
+        "limit": 20
+      },
+      "error": null,
+      "nodes": [],
+      "edges": [
+        "e13584",
+        "e13585",
+        "e13587",
+        "e13588",
+        "e13589",
+        "e13590",
+        "e13591",
+        "e13593",
+        "e13594",
+        "e13595",
+        "e13596",
+        "e13597",
+        "e13598",
+        "e13600",
+        "e13601",
+        "e13602",
+        "e13603",
+        "e13604",
+        "e13605",
+        "e13606",
+        "e13607"
+      ]
+    },
+    {
+      "tool": "kg_neighbours",
+      "args": {
+        "node_id": "uniprot:P48546",
+        "node_type": "adverse_event"
+      },
+      "error": null,
+      "nodes": [
+        "uniprot:P48546"
+      ],
+      "edges": []
+    },
+    {
+      "tool": "kg_paths",
+      "args": {
+        "node_id": "uniprot:P30988",
+        "end_type": "adverse_event",
+        "limit": 40
+      },
+      "error": null,
+      "nodes": [],
+      "edges": [
+        "e13120",
+        "e13121",
+        "e13123",
+        "e13124",
+        "e13125",
+        "e13126",
+        "e13127",
+        "e13128",
+        "e13129",
+        "e13130",
+        "e13131",
+        "e13132",
+        "e13133",
+        "e13135",
+        "e13137",
+        "e13138",
+        "e13141",
+        "e13142",
+        "e13143",
+        "e13144",
+        "e13145",
+        "e13149",
+        "e13150",
+        "e13153",
+        "e13155",
+        "e13156",
+        "e13157",
+        "e13158",
+        "e13160",
+        "e13161",
+        "e13163",
+        "e13164",
+        "e13167",
+        "e13168",
+        "e13169",
+        "e13170",
+        "e13171",
+        "e13172",
+        "e13174",
+        "e13175",
+        "e13176",
+        "e13179",
+        "e13181"
+      ]
+    },
+    {
+      "tool": "kg_paths",
+      "args": {
+        "end_type": "adverse_event",
+        "limit": 40,
+        "node_id": "uniprot:P34998"
+      },
+      "error": null,
+      "nodes": [],
+      "edges": []
+    },
+    {
+      "tool": "kg_paths",
+      "args": {
+        "end_type": "adverse_event",
+        "limit": 30,
+        "node_id": "uniprot:P41587"
+      },
+      "error": null,
+      "nodes": [],
+      "edges": []
+    },
+    {
+      "tool": "kg_paths",
+      "args": {
+        "end_type": "adverse_event",
+        "limit": 30,
+        "node_id": "uniprot:P47872"
+      },
+      "error": null,
+      "nodes": [],
+      "edges": []
+    }
+  ],
+  "paths_given": [
+    {
+      "id": "P1",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13585"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:acutekidneyinjury"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P2",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13587"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:asthma"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P3",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13588"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:bloodglucosedecreased"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P4",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13589"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:bloodglucoseincreased"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P5",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13590"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:conditionaggravated"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P6",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13591"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:death"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P7",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13593"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:dyspnoea"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P8",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13594"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:haemoptysis"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P9",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13595"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:headache"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P10",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13596"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:hypoglycaemia"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P11",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13597"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:hypotension"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P12",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584",
+        "e13598"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341",
+        "adverse_event:lungdisorder"
+      ],
+      "score": 1.7606
+    },
+    {
+      "id": "P13",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11044"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:abdominaldistension"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P14",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11045"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:abdominalpainupper"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P15",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11046"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:abdominalpain"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P16",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11047"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:death"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P17",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11048"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:decreasedappetite"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P18",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11049"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:dehydration"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P19",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11050"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:devicerelatedinfection"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P20",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11051"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:diarrhoea"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P21",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11054"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:flatulence"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P22",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11055"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:hospitalisation"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P23",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11056"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:inappropriatescheduleofproductadministration"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P24",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043",
+        "e11057"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987",
+        "adverse_event:intestinalobstruction"
+      ],
+      "score": 1.7506
+    },
+    {
+      "id": "P25",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13733"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:abdominaldistension"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P26",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13734"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:abdominalpainupper"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P27",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13735"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:anaphylacticreaction"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P28",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13736"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:anaphylacticshock"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P29",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13737"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:arthralgia"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P30",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13738"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:bloodcholesterolincreased"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P31",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13739"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:bloodpressuredecreased"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P32",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13740"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:bloodtestosteronedecreased"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P33",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13741"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:burningsensation"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P34",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13742"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:decreasedappetite"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P35",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13743"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:diarrhoea"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P36",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732",
+        "e13744"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490",
+        "adverse_event:hyperhidrosis"
+      ],
+      "score": 1.7428
+    },
+    {
+      "id": "P37",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13785"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:arthralgia"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P38",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13787"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:backpain"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P39",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13788"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:bonepain"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P40",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13789"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:death"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P41",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13790"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:devicemalfunction"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P42",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13791"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:deviceoperationalissue"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P43",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13792"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:dizziness"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P44",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13793"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:dyspnoea"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P45",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13794"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:fall"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P46",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13796"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:gaitdisturbance"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P47",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13797"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:headache"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P48",
+      "protein": "uniprot:Q03431",
+      "rank": 50.0,
+      "edges": [
+        "e50",
+        "e13784",
+        "e13798"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q03431",
+        "chembl:CHEMBL1201549",
+        "adverse_event:injectionsitebruising"
+      ],
+      "score": 1.7343
+    },
+    {
+      "id": "P49",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13121"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:acutekidneyinjury"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P50",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13123"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:arthralgia"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P51",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13124"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:backpain"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P52",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13125"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:bloodglucosedecreased"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P53",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13126"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:bloodglucoseincreased"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P54",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13127"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:cardiacfailurecongestive"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P55",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13128"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:chestpain"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P56",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13129"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:chronickidneydisease"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P57",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13130"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:decreasedappetite"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P58",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13131"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:diabetemellitus"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P59",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13132"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:diarrhoea"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P60",
+      "protein": "uniprot:P30988",
+      "rank": 100.0,
+      "edges": [
+        "e100",
+        "e13120",
+        "e13133"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P30988",
+        "chembl:CHEMBL2103758",
+        "adverse_event:dizziness"
+      ],
+      "score": 1.7294
+    },
+    {
+      "id": "P61",
+      "protein": "uniprot:P21462",
+      "rank": 75.0,
+      "edges": [
+        "e75",
+        "e1406",
+        "e18223"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P21462",
+        "cell_type:neutrophil",
+        "adverse_event:druginducedagranulocytosis"
+      ],
+      "score": 1.2619
+    },
+    {
+      "id": "P62",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e735"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "biological_process:intestinalgrowth"
+      ],
+      "score": 1.2041
+    },
+    {
+      "id": "P63",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13534"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:carcinogenicity"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P64",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13535"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:abdominalpainupper"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P65",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13536"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:accidentalunderdose"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P66",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13537"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:alopecia"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P67",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13538"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:bloodglucoseincreased"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P68",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13540"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:decreasedappetite"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P69",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13541"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:diarrhoea"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P70",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13542"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:dizziness"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P71",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13544"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:eructation"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P72",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13545"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:extradoseadministered"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P73",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13547"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:headache"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P74",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e13533",
+        "e13548"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL4297839",
+        "adverse_event:illness"
+      ],
+      "score": 1.1054
+    },
+    {
+      "id": "P75",
+      "protein": "uniprot:Q14002",
+      "rank": 110.0,
+      "edges": [
+        "e110",
+        "e2176"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q14002",
+        "disease:gastriccarcinoma"
+      ],
+      "score": 0.7135
+    },
+    {
+      "id": "P76",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e15988"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "bindingdb:50663567"
+      ],
+      "score": 0.665
+    },
+    {
+      "id": "P77",
+      "protein": "uniprot:P31946",
+      "rank": 3.0,
+      "edges": [
+        "e3",
+        "e15989"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P31946",
+        "bindingdb:50663572"
+      ],
+      "score": 0.665
+    },
+    {
+      "id": "P78",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13575"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL1933349"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P79",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13576"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL1933350"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P80",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13577"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL2381848"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P81",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13578"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL3545269"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P82",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13579"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL3707278"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P83",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13580"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL3707351"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P84",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13581"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL4297741"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P85",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13582"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL4298213"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P86",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13583"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL4650274"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P87",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13584"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314341"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P88",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e13610"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "chembl:CHEMBL5314342"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P89",
+      "protein": "uniprot:P47871",
+      "rank": 8.0,
+      "edges": [
+        "e8",
+        "e16459"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47871",
+        "bindingdb:50266691"
+      ],
+      "score": 0.6521
+    },
+    {
+      "id": "P90",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16515"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459981"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P91",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16516"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50275598"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P92",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16517"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50597204"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P93",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16518"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459982"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P94",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16519"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459989"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P95",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16520"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459980"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P96",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16521"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459985"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P97",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16522"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459987"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P98",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16523"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "bindingdb:50459988"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P99",
+      "protein": "uniprot:P48546",
+      "rank": 12.0,
+      "edges": [
+        "e12",
+        "e16524"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P48546",
+        "chembl:CHEMBL453457"
+      ],
+      "score": 0.6489
+    },
+    {
+      "id": "P100",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11043"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2104987"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P101",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11069"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL2108318"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P102",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e11070"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL4563522"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P103",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e14999"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3822928"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P104",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15000"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3823133"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P105",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15001"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3823541"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P106",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15002"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3823976"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P107",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15003"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3822792"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P108",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15004"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3823835"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P109",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15005"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3823327"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P110",
+      "protein": "uniprot:O95838",
+      "rank": 13.0,
+      "edges": [
+        "e13",
+        "e15006"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O95838",
+        "chembl:CHEMBL3823847"
+      ],
+      "score": 0.6484
+    },
+    {
+      "id": "P111",
+      "protein": "uniprot:P47872",
+      "rank": 19.0,
+      "edges": [
+        "e19",
+        "e13636"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47872",
+        "chembl:CHEMBL1201488"
+      ],
+      "score": 0.6462
+    },
+    {
+      "id": "P112",
+      "protein": "uniprot:P47872",
+      "rank": 19.0,
+      "edges": [
+        "e19",
+        "e13637"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47872",
+        "chembl:CHEMBL1201616"
+      ],
+      "score": 0.6462
+    },
+    {
+      "id": "P113",
+      "protein": "uniprot:P47872",
+      "rank": 19.0,
+      "edges": [
+        "e19",
+        "e13638"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47872",
+        "chembl:CHEMBL6067494"
+      ],
+      "score": 0.6462
+    },
+    {
+      "id": "P114",
+      "protein": "uniprot:P47872",
+      "rank": 19.0,
+      "edges": [
+        "e19",
+        "e16488"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47872",
+        "chembl:CHEMBL1255581"
+      ],
+      "score": 0.6462
+    },
+    {
+      "id": "P115",
+      "protein": "uniprot:P47872",
+      "rank": 19.0,
+      "edges": [
+        "e19",
+        "e16489"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P47872",
+        "chembl:CHEMBL1256314"
+      ],
+      "score": 0.6462
+    },
+    {
+      "id": "P116",
+      "protein": "uniprot:P32241",
+      "rank": 21.0,
+      "edges": [
+        "e21",
+        "e16001"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P32241",
+        "chembl:CHEMBL3884667"
+      ],
+      "score": 0.6457
+    },
+    {
+      "id": "P117",
+      "protein": "uniprot:P32241",
+      "rank": 21.0,
+      "edges": [
+        "e21",
+        "e16002"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P32241",
+        "bindingdb:392076"
+      ],
+      "score": 0.6457
+    },
+    {
+      "id": "P118",
+      "protein": "uniprot:P32241",
+      "rank": 21.0,
+      "edges": [
+        "e21",
+        "e16003"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P32241",
+        "bindingdb:50498950"
+      ],
+      "score": 0.6457
+    },
+    {
+      "id": "P119",
+      "protein": "uniprot:P32241",
+      "rank": 21.0,
+      "edges": [
+        "e21",
+        "e16008"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P32241",
+        "chembl:CHEMBL524852"
+      ],
+      "score": 0.6457
+    },
+    {
+      "id": "P120",
+      "protein": "uniprot:P32241",
+      "rank": 21.0,
+      "edges": [
+        "e21",
+        "e16009"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P32241",
+        "bindingdb:50498951"
+      ],
+      "score": 0.6457
+    },
+    {
+      "id": "P121",
+      "protein": "uniprot:P32241",
+      "rank": 21.0,
+      "edges": [
+        "e21",
+        "e16012"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P32241",
+        "bindingdb:86051"
+      ],
+      "score": 0.6457
+    },
+    {
+      "id": "P122",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13732"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1201490"
+      ],
+      "score": 0.6455
+    },
+    {
+      "id": "P123",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e13758"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "chembl:CHEMBL1237026"
+      ],
+      "score": 0.6455
+    },
+    {
+      "id": "P124",
+      "protein": "uniprot:Q02643",
+      "rank": 22.0,
+      "edges": [
+        "e22",
+        "e16989"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q02643",
+        "bindingdb:36351"
+      ],
+      "score": 0.6455
+    },
+    {
+      "id": "P125",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16206"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL499507"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P126",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16207"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL525613"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P127",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16208"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL525419"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P128",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16209"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL526315"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P129",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16210"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL503123"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P130",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16211"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL524494"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P131",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16212"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL524495"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P132",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16213"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL498948"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P133",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16214"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL524683"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P134",
+      "protein": "uniprot:P41586",
+      "rank": 26.0,
+      "edges": [
+        "e26",
+        "e16215"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P41586",
+        "chembl:CHEMBL526360"
+      ],
+      "score": 0.6447
+    },
+    {
+      "id": "P135",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e720"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:H00103"
+      ],
+      "score": 0.5567
+    },
+    {
+      "id": "P136",
+      "protein": "uniprot:P20851",
+      "rank": 39.0,
+      "edges": [
+        "e39",
+        "e1235"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P20851",
+        "kegg:H00106"
+      ],
+      "score": 0.3478
+    },
+    {
+      "id": "P137",
+      "protein": "uniprot:O43291",
+      "rank": 131.0,
+      "edges": [
+        "e131",
+        "e2405"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:O43291",
+        "kegg:H01174"
+      ],
+      "score": 0.3461
+    },
+    {
+      "id": "P138",
+      "protein": "uniprot:Q13588",
+      "rank": 78.0,
+      "edges": [
+        "e78",
+        "e1413"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q13588",
+        "kegg:H00605"
+      ],
+      "score": 0.2367
+    },
+    {
+      "id": "P139",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e715",
+        "e10585"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:hsa04610",
+        "adverse_event:hypoacusis"
+      ],
+      "score": 0.0309
+    },
+    {
+      "id": "P140",
+      "protein": "uniprot:P20851",
+      "rank": 39.0,
+      "edges": [
+        "e39",
+        "e1233",
+        "e10585"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P20851",
+        "kegg:hsa04610",
+        "adverse_event:hypoacusis"
+      ],
+      "score": 0.0306
+    },
+    {
+      "id": "P141",
+      "protein": "uniprot:P10909",
+      "rank": 54.0,
+      "edges": [
+        "e54",
+        "e1310",
+        "e10585"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P10909",
+        "kegg:hsa04610",
+        "adverse_event:hypoacusis"
+      ],
+      "score": 0.0305
+    },
+    {
+      "id": "P142",
+      "protein": "uniprot:P34925",
+      "rank": 55.0,
+      "edges": [
+        "e55",
+        "e1318",
+        "e10590"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P34925",
+        "kegg:hsa04310",
+        "disease:wntdrivencolorectalcancercrc"
+      ],
+      "score": 0.0254
+    },
+    {
+      "id": "P143",
+      "protein": "uniprot:P07360",
+      "rank": 11.0,
+      "edges": [
+        "e11",
+        "e715",
+        "e18243"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P07360",
+        "kegg:hsa04610",
+        "adverse_event:embolicstroke"
+      ],
+      "score": 0.0093
+    },
+    {
+      "id": "P144",
+      "protein": "uniprot:P20851",
+      "rank": 39.0,
+      "edges": [
+        "e39",
+        "e1233",
+        "e18243"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P20851",
+        "kegg:hsa04610",
+        "adverse_event:embolicstroke"
+      ],
+      "score": 0.0092
+    },
+    {
+      "id": "P145",
+      "protein": "uniprot:P10909",
+      "rank": 54.0,
+      "edges": [
+        "e54",
+        "e1310",
+        "e18243"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P10909",
+        "kegg:hsa04610",
+        "adverse_event:embolicstroke"
+      ],
+      "score": 0.0092
+    },
+    {
+      "id": "P146",
+      "protein": "uniprot:P34925",
+      "rank": 55.0,
+      "edges": [
+        "e55",
+        "e1318",
+        "e10591"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:P34925",
+        "kegg:hsa04310",
+        "adverse_event:bonetoxicity"
+      ],
+      "score": 0.0076
+    },
+    {
+      "id": "P147",
+      "protein": "uniprot:Q86WN2",
+      "rank": 62.0,
+      "edges": [
+        "e62",
+        "e1332",
+        "e10588"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q86WN2",
+        "kegg:hsa04630",
+        "adverse_event:allergicreaction"
+      ],
+      "score": 0.0047
+    },
+    {
+      "id": "P148",
+      "protein": "uniprot:Q86WN2",
+      "rank": 62.0,
+      "edges": [
+        "e62",
+        "e1332",
+        "e10586"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q86WN2",
+        "kegg:hsa04630",
+        "adverse_event:infusionreaction"
+      ],
+      "score": 0.0033
+    },
+    {
+      "id": "P149",
+      "protein": "uniprot:Q86WN2",
+      "rank": 62.0,
+      "edges": [
+        "e62",
+        "e1332",
+        "e10587"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q86WN2",
+        "kegg:hsa04630",
+        "adverse_event:infusionreaction"
+      ],
+      "score": 0.0033
+    },
+    {
+      "id": "P150",
+      "protein": "uniprot:Q86WN2",
+      "rank": 62.0,
+      "edges": [
+        "e62",
+        "e1331",
+        "e10579"
+      ],
+      "nodes": [
+        "peptide:Cotadutide",
+        "uniprot:Q86WN2",
+        "kegg:hsa04060",
+        "adverse_event:infusionreaction"
+      ],
+      "score": 0.0031
+    }
+  ],
+  "explored": {
+    "nodes_shown": 149,
+    "edges_shown": 175,
+    "nodes_from_tools": [],
+    "edges_from_tools": [
+      "e13135",
+      "e13137",
+      "e13138",
+      "e13141",
+      "e13142",
+      "e13143",
+      "e13144",
+      "e13145",
+      "e13149",
+      "e13150",
+      "e13153",
+      "e13155",
+      "e13156",
+      "e13157",
+      "e13158",
+      "e13160",
+      "e13161",
+      "e13163",
+      "e13164",
+      "e13167",
+      "e13168",
+      "e13169",
+      "e13170",
+      "e13171",
+      "e13172",
+      "e13174",
+      "e13175",
+      "e13176",
+      "e13179",
+      "e13181",
+      "e13600",
+      "e13601",
+      "e13602",
+      "e13603",
+      "e13604",
+      "e13605",
+      "e13606",
+      "e13607"
+    ],
+    "edges_cited": [
+      "e100",
+      "e11043",
+      "e11044",
+      "e11046",
+      "e11048",
+      "e11051",
+      "e12",
+      "e13",
+      "e13120",
+      "e13123",
+      "e13124",
+      "e13125",
+      "e13126",
+      "e13130",
+      "e13132",
+      "e13133",
+      "e13135",
+      "e13138",
+      "e13144",
+      "e13149",
+      "e13150",
+      "e13153",
+      "e13155",
+      "e13157",
+      "e13174",
+      "e13175",
+      "e13176",
+      "e13533",
+      "e13534",
+      "e13535",
+      "e13540",
+      "e13541",
+      "e13542",
+      "e13547",
+      "e13584",
+      "e13589",
+      "e13593",
+      "e13595",
+      "e13596",
+      "e13597",
+      "e13732",
+      "e13733",
+      "e13734",
+      "e13735",
+      "e13737",
+      "e13742",
+      "e13743",
+      "e13784",
+      "e13785",
+      "e13787",
+      "e13792",
+      "e13793",
+      "e13797",
+      "e1406",
+      "e18223",
+      "e22",
+      "e50",
+      "e75",
+      "e8"
+    ],
+    "nodes_cited": [
+      "adverse_event:abdominaldistension",
+      "adverse_event:abdominalpain",
+      "adverse_event:abdominalpainupper",
+      "adverse_event:anaphylacticreaction",
+      "adverse_event:arthralgia",
+      "adverse_event:backpain",
+      "adverse_event:bloodglucosedecreased",
+      "adverse_event:bloodglucoseincreased",
+      "adverse_event:carcinogenicity",
+      "adverse_event:decreasedappetite",
+      "adverse_event:diarrhoea",
+      "adverse_event:dizziness",
+      "adverse_event:druginducedagranulocytosis",
+      "adverse_event:dyspnoea",
+      "adverse_event:headache",
+      "adverse_event:hypoglycaemia",
+      "adverse_event:hypotension",
+      "adverse_event:weightdecreased",
+      "cell_type:neutrophil",
+      "chembl:CHEMBL1201490",
+      "chembl:CHEMBL1201549",
+      "chembl:CHEMBL2103758",
+      "chembl:CHEMBL2104987",
+      "chembl:CHEMBL3989767",
+      "chembl:CHEMBL4297839",
+      "chembl:CHEMBL4594242",
+      "chembl:CHEMBL5314341",
+      "peptide:Cotadutide",
+      "uniprot:O95838",
+      "uniprot:P21462",
+      "uniprot:P30988",
+      "uniprot:P47871",
+      "uniprot:P48546",
+      "uniprot:Q02643",
+      "uniprot:Q03431"
+    ],
+    "edges_cited_from_tools": [
+      "e13135",
+      "e13138",
+      "e13144",
+      "e13149",
+      "e13150",
+      "e13153",
+      "e13155",
+      "e13157",
+      "e13174",
+      "e13175",
+      "e13176"
+    ]
+  }
+}

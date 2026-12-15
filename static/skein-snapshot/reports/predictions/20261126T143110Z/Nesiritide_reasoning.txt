@@ -1,0 +1,52 @@
+Assumption: the intervention is a peptide-like agent that cannot readily cross cell membranes. The graph only shows it as "Nesiritide" in predicted-interaction edges. I treat it as a novel natriuretic-peptide-like agent that acts at the cell surface, and I do not identify it with any known drug.
+
+Step 1 triage:
+- NPR1 (GC-A): likely perturbed. It is a cell-surface receptor with many agonist and binder precedents (e853, e1452, e1456). Agonism raises cGMP in vascular smooth muscle and kidney, which causes vasodilation and natriuresis.
+- NPR2 (GC-B): likely perturbed. It is a cell-surface receptor with agonist precedent (e1455, e1471). Agonism acts on the vasculature and on bone growth plates. It is also in the cGMP-PKG and vascular smooth muscle contraction pathways (e920, e919).
+- NPR3 (clearance receptor): likely perturbed. It is a cell-surface receptor with many binders (e1669 onward). It mostly clears peptide and has little direct adverse-event consequence.
+- GUCY2C: uncertain. It is a cell-surface receptor, and linaclotide and plecanatide activate it (e2558, e1472). Plecanatide FAERS reports include diarrhoea (e1480). The only support for this interaction is the prediction itself, so any event from it carries low confidence.
+- GUCY2D and GUCY2F are retinal photoreceptor cyclases, and GUCY1B1 and GUCY1B2 are soluble cyclases. Retinal and soluble cyclases are unlikely perturbed because they are not accessible to a peptide.
+- Serpins, ALOX enzymes, the SDR family, 14-3-3 proteins, MAGE proteins, PMPCB, UQCRC1, SMYD2, GDPD3, NUDT8 and PMVK are intracellular. They are unlikely perturbed because a peptide cannot cross the membrane, and no adverse event is predicted from them.
+- CPA1, CPA2, CPA4 and SERPINB2 are secreted proteins with no precedent for peptide binding and weak links. CPA2 is linked to pancreatitis (e1073), but that link is genetic and relates to asparaginase. It is unlikely perturbed.
+- LCN2 is secreted, but its only precedent is siderophore binding. It is unlikely perturbed.
+- CTSL is not covered by any retrieved edge, so I make no prediction from it.
+
+Step 2/4 records. The graph has no AE edges for NPR1 or NPR2, so these chains rest on established physiology and are inferred.
+
+1. Hypotension
+- Proteins: NPR1, with NPR2 contributing.
+- Chain: receptor agonism raises cGMP and activates PKG in vascular smooth muscle. This causes vasodilation within minutes to hours, lowers blood pressure, and produces symptomatic hypotension.
+- KG path: e853 > e1452 (agonist precedent for NPR1). The AE hop is inferred. NPR2 adds e854 > e920.
+- Association strength: moderate.
+- Frequency: about 11%, a reasoned estimate with no quantitative reference.
+- Severity: mild/moderate.
+- Confidence: medium.
+- Least certain part: frequency.
+
+2. Dizziness
+- Protein: NPR1.
+- Chain: hypotension reduces cerebral perfusion, which causes dizziness.
+- KG path: e853 > e1452. The hypotension-to-dizziness hop is inferred.
+- Frequency: about 6%, an estimate.
+- Severity: mild/moderate.
+- Confidence: medium.
+
+3. Headache
+- Protein: NPR1.
+- Chain: cGMP-mediated cerebral vasodilation causes headache.
+- KG path: e853 > e1452. The AE hop is inferred.
+- Frequency: about 8%, an estimate.
+- Severity: mild/moderate.
+- Confidence: low. I retain it only as a generic vasodilator effect, with a mechanism that is explained.
+
+4. Blood creatinine increased
+- Protein: NPR1.
+- Chain: natriuresis and falling blood pressure reduce renal perfusion, which can cause a transient rise in creatinine.
+- KG path: e853 > e1452. The AE hop is inferred.
+- Frequency: about 4%, an estimate.
+- Severity: mild/moderate.
+- Confidence: low.
+
+Step 3: NPR1 and NPR2 converge on cGMP-PKG vasodilation, so hypotension has two contributing receptors. NPR3 clearance may offset the effect. Anything else would be speculative.
+
+Step 6: The overall mix is mostly mild/moderate events, with a small severe share from symptomatic hypotension.

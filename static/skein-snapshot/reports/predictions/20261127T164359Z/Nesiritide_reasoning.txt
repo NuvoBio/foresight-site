@@ -1,0 +1,22 @@
+Triage assumes a peptide, cell-impermeant intervention. The top hits are natriuretic peptide receptors, which suggests a natriuretic-peptide-like agent. That is inference from the protein list, not an identification of a known drug.
+
+Likely perturbed:
+- NPR1, NPR2 and NPR3 are cell-surface receptors. Carperitide acts at all three (e12870, e12871, e12872), PL-3994 acts at NPR1 (e12873), and vosoritide targets NPR2 (e13055). Agonism is assumed.
+- GUCY2C is a cell-surface receptor with approved agonists (plecanatide e13058, linaclotide e13084), plus the literature edges e23467 and e7029.
+
+Uncertain, with no events predicted from them:
+- GUCY2D and GUCY2F are photoreceptor cyclases.
+- SERPINC1, F13A1, the other serpins, the carboxypeptidases, the cathepsins and LCN2 are secreted proteins with no directional evidence.
+
+Unlikely perturbed:
+- GUCY1B2, the ADCY isoforms, the 14-3-3 proteins, JUP and the dehydrogenases are intracellular or non-specific hits.
+
+Mechanisms for the retained events:
+- Hypotension: NPR1 and NPR2 agonism raises cGMP in vascular smooth muscle, which causes vasodilation and natriuresis. Blood pressure falls within minutes to hours. The vosoritide report of cardiovascular adverse events (e27775) supports this through NPR2. Dizziness and headache follow from the fall in blood pressure and from vasodilation.
+- GUCY2C agonism raises cGMP and intestinal secretion. This produces diarrhoea, abdominal pain, distension and flatulence, as seen in the plecanatide FAERS edges.
+- Injection site reactions come from NPR2-targeting peptide pharmacology (vosoritide: e27778, e27780, e27786). The route is subcutaneous injection, so this is a formulation or route effect and not a protein effect. I rate it low confidence.
+- Growth effects: NPR2 agonism promotes chondrocyte growth. I predict no adverse event from this in adults.
+
+Convergence: NPR1 and NPR2 both lower blood pressure. Diarrhoea from GUCY2C adds volume loss, which would worsen the hypotension and dizziness.
+
+Confidence is medium at most, because the direction is assumed and there is no quantitative reference for this intervention.

@@ -1,0 +1,35 @@
+Step 1 triage. The intervention is an NPR1 agonist. The ligand precedent (carperitide, ANP analogues, PL-3994) points to a peptide, so I assume it cannot cross the plasma membrane. I made no tool calls and relied on the listed paths and evidence.
+
+- NPR1 (GC-A) is the intended target and is likely perturbed. It is a cell-surface receptor that raises cGMP in vascular smooth muscle, kidney and adrenal tissue. Agonism causes vasodilation, natriuresis and diuresis, and suppresses renin and aldosterone. The graph links it to chembl agonists (e12869, e12873) and bindingdb peptides.
+- NPR2 (GC-B) is likely perturbed. It is a cell-surface receptor with CNP and vosoritide precedent (e13055, e12872, e28755). Natriuretic peptide agonists commonly cross-react with it, so a mild vasodilatory contribution is plausible.
+- NPR3 (clearance receptor) is likely perturbed, since it is a cell-surface receptor with bindingdb ligands. It does not signal through cGMP, so I attribute no adverse event to it.
+- GUCY2C is uncertain. It is a cell-surface receptor with agonist precedent (linaclotide, plecanatide), but a natriuretic-peptide-like agent is not expected to activate it. Any diarrhoea from it would be speculative, so I drop it.
+- Intracellular proteins are unlikely perturbed because the intervention is a peptide that cannot enter cells. This covers the serpins B, ALOX family, cathepsins, 14-3-3 proteins, actins, MAGE proteins, soluble guanylate cyclases, adenylate cyclases, SMYD proteins, GADD45 proteins, CTNNB1 and the mitochondrial proteins. Many of these are also typical non-specific hits.
+- Secreted proteins are accessible but have no precedent or mechanism, so they are unlikely perturbed. This covers the extracellular serpins (including SERPINE1 and SERPINC1), the carboxypeptidases and LCN2. I predict no adverse event from the serpin paths: these edges concern other drugs, and the insulin and exenatide chains do not explain anything for this intervention.
+
+Step 2 and Step 4 records, all driven by NPR1 (with NPR2 contributing to vasodilation).
+
+Hypotension
+- Mechanism: NPR1 agonism raises cGMP in vascular smooth muscle. This causes vasodilation and natriuresis, which reduces preload and blood pressure within minutes to hours.
+- Evidence: graph support is the agonist precedent (e12869, e6402). The mechanism is established physiology, supplied by inference, as the graph holds no direct hypotension edge.
+- Association: strong. Frequency: about 25%, an estimate with no quantitative reference. Severity: mild/moderate.
+- Confidence: medium.
+
+Dizziness
+- Mechanism: it follows from the blood pressure fall (cerebral and orthostatic hypoperfusion).
+- Association: moderate. Frequency: about 10%, an estimate. Severity: mild/moderate.
+- Confidence: medium.
+
+Headache
+- Mechanism: cGMP-mediated cerebral vasodilation.
+- Association: moderate. Frequency: about 10%, an estimate. Severity: mild/moderate.
+- Confidence: medium.
+
+Acute kidney injury
+- Mechanism: excessive hypotension and a fall in glomerular filtration pressure from volume depletion.
+- Association: weak. Frequency: about 3%, an estimate. Severity: severe.
+- Confidence: low. It is retained only because it is a severe event.
+
+Step 3. NPR1 and NPR2 converge on vasodilation. NPR1 dominates, so I do not treat this as independent convergent support.
+
+Overall severity distribution: mostly mild/moderate.
